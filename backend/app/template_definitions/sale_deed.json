@@ -1,0 +1,295 @@
+{
+  "slug": "sale_deed",
+  "name_en": "Sale Deed",
+  "name_ur": "بیع نامہ",
+  "description_en": "A legal document for the sale and transfer of immovable property between seller and buyer in Pakistan.",
+  "description_ur": "پاکستان میں بائع اور خریدار کے درمیان غیر منقولہ جائیداد کی فروخت اور منتقلی کی قانونی دستاویز۔",
+  "category": "property",
+  "stamp_value_pkr": 100,
+  "steps": [
+    {
+      "step": 1,
+      "title_en": "Seller Details",
+      "title_ur": "بائع کی تفصیلات",
+      "fields": [
+        {
+          "key": "seller_name",
+          "label_en": "Seller Name",
+          "label_ur": "بائع کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter seller's full name",
+          "placeholder_ur": "بائع کا پورا نام درج کریں"
+        },
+        {
+          "key": "seller_father_name",
+          "label_en": "Father's / Husband's Name",
+          "label_ur": "والد / شوہر کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter father's or husband's name",
+          "placeholder_ur": "والد یا شوہر کا نام درج کریں"
+        },
+        {
+          "key": "seller_cnic",
+          "label_en": "CNIC Number",
+          "label_ur": "شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "seller_address",
+          "label_en": "Permanent Address",
+          "label_ur": "مستقل پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete permanent address",
+          "placeholder_ur": "مکمل مستقل پتہ درج کریں"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "title_en": "Buyer Details",
+      "title_ur": "خریدار کی تفصیلات",
+      "fields": [
+        {
+          "key": "buyer_name",
+          "label_en": "Buyer Name",
+          "label_ur": "خریدار کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter buyer's full name",
+          "placeholder_ur": "خریدار کا پورا نام درج کریں"
+        },
+        {
+          "key": "buyer_father_name",
+          "label_en": "Father's / Husband's Name",
+          "label_ur": "والد / شوہر کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter father's or husband's name",
+          "placeholder_ur": "والد یا شوہر کا نام درج کریں"
+        },
+        {
+          "key": "buyer_cnic",
+          "label_en": "CNIC Number",
+          "label_ur": "شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "buyer_address",
+          "label_en": "Permanent Address",
+          "label_ur": "مستقل پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete permanent address",
+          "placeholder_ur": "مکمل مستقل پتہ درج کریں"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "title_en": "Property Details",
+      "title_ur": "جائیداد کی تفصیلات",
+      "fields": [
+        {
+          "key": "property_description",
+          "label_en": "Property Description",
+          "label_ur": "جائیداد کی تفصیل",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Describe the property in detail",
+          "placeholder_ur": "جائیداد کی تفصیل بیان کریں"
+        },
+        {
+          "key": "property_area",
+          "label_en": "Property Area",
+          "label_ur": "جائیداد کا رقبہ",
+          "type": "number",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Enter area size",
+          "placeholder_ur": "رقبے کی مقدار درج کریں"
+        },
+        {
+          "key": "area_unit",
+          "label_en": "Area Unit",
+          "label_ur": "رقبے کی اکائی",
+          "type": "select",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "options": [
+            { "value": "marla", "label_en": "Marla", "label_ur": "مرلہ" },
+            { "value": "kanal", "label_en": "Kanal", "label_ur": "کنال" },
+            { "value": "acre", "label_en": "Acre", "label_ur": "ایکڑ" },
+            { "value": "sq_feet", "label_en": "Square Feet", "label_ur": "مربع فٹ" },
+            { "value": "sq_yards", "label_en": "Square Yards", "label_ur": "مربع گز" }
+          ],
+          "placeholder_en": "Select area unit",
+          "placeholder_ur": "رقبے کی اکائی منتخب کریں"
+        },
+        {
+          "key": "khasra_number",
+          "label_en": "Khasra Number",
+          "label_ur": "خسرہ نمبر",
+          "type": "text",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Enter Khasra/Survey number",
+          "placeholder_ur": "خسرہ / سروے نمبر درج کریں"
+        },
+        {
+          "key": "property_location",
+          "label_en": "Property Location",
+          "label_ur": "جائیداد کا مقام",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete property location with landmarks",
+          "placeholder_ur": "نشانیوں کے ساتھ جائیداد کا مکمل مقام درج کریں"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "title_en": "Financial Details",
+      "title_ur": "مالی تفصیلات",
+      "fields": [
+        {
+          "key": "sale_price",
+          "label_en": "Total Sale Price (PKR)",
+          "label_ur": "کل فروخت کی قیمت (روپے)",
+          "type": "currency",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Enter total sale price",
+          "placeholder_ur": "کل فروخت کی قیمت درج کریں"
+        },
+        {
+          "key": "advance_paid",
+          "label_en": "Advance Amount Paid (PKR)",
+          "label_ur": "پیشگی ادا شدہ رقم (روپے)",
+          "type": "currency",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Enter advance amount paid",
+          "placeholder_ur": "پیشگی ادا شدہ رقم درج کریں"
+        },
+        {
+          "key": "remaining_amount",
+          "label_en": "Remaining Amount (PKR)",
+          "label_ur": "باقی رقم (روپے)",
+          "type": "currency",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Enter remaining amount",
+          "placeholder_ur": "باقی رقم درج کریں"
+        },
+        {
+          "key": "payment_mode",
+          "label_en": "Mode of Payment",
+          "label_ur": "ادائیگی کا طریقہ",
+          "type": "select",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "options": [
+            { "value": "cash", "label_en": "Cash", "label_ur": "نقد" },
+            { "value": "cheque", "label_en": "Cheque", "label_ur": "چیک" },
+            { "value": "bank_transfer", "label_en": "Bank Transfer", "label_ur": "بینک ٹرانسفر" },
+            { "value": "online", "label_en": "Online Transfer", "label_ur": "آن لائن ٹرانسفر" },
+            { "value": "mixed", "label_en": "Mixed / Multiple", "label_ur": "مخلوط / متعدد" }
+          ],
+          "placeholder_en": "Select mode of payment",
+          "placeholder_ur": "ادائیگی کا طریقہ منتخب کریں"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "title_en": "Witnesses",
+      "title_ur": "گواہان",
+      "fields": [
+        {
+          "key": "witness_1_name",
+          "label_en": "First Witness Name",
+          "label_ur": "پہلے گواہ کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter first witness's full name",
+          "placeholder_ur": "پہلے گواہ کا پورا نام درج کریں"
+        },
+        {
+          "key": "witness_1_cnic",
+          "label_en": "First Witness CNIC",
+          "label_ur": "پہلے گواہ کا شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "witness_2_name",
+          "label_en": "Second Witness Name",
+          "label_ur": "دوسرے گواہ کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter second witness's full name",
+          "placeholder_ur": "دوسرے گواہ کا پورا نام درج کریں"
+        },
+        {
+          "key": "witness_2_cnic",
+          "label_en": "Second Witness CNIC",
+          "label_ur": "دوسرے گواہ کا شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        }
+      ]
+    }
+  ]
+}

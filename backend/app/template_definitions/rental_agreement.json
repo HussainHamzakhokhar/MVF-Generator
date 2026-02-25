@@ -1,0 +1,266 @@
+{
+  "slug": "rental_agreement",
+  "name_en": "Rental Agreement",
+  "name_ur": "کرایہ نامہ",
+  "description_en": "A legally binding rental agreement between landlord and tenant for residential or commercial property in Pakistan.",
+  "description_ur": "پاکستان میں رہائشی یا تجارتی جائیداد کے لیے مالک مکان اور کرایہ دار کے درمیان قانونی طور پر پابند کرایہ نامہ۔",
+  "category": "property",
+  "stamp_value_pkr": 50,
+  "steps": [
+    {
+      "step": 1,
+      "title_en": "Landlord Details",
+      "title_ur": "مالک مکان کی تفصیلات",
+      "fields": [
+        {
+          "key": "landlord_name",
+          "label_en": "Landlord Name",
+          "label_ur": "مالک مکان کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter landlord's full name",
+          "placeholder_ur": "مالک مکان کا پورا نام درج کریں"
+        },
+        {
+          "key": "landlord_father_name",
+          "label_en": "Father's / Husband's Name",
+          "label_ur": "والد / شوہر کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter father's or husband's name",
+          "placeholder_ur": "والد یا شوہر کا نام درج کریں"
+        },
+        {
+          "key": "landlord_cnic",
+          "label_en": "CNIC Number",
+          "label_ur": "شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "landlord_address",
+          "label_en": "Permanent Address",
+          "label_ur": "مستقل پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete permanent address",
+          "placeholder_ur": "مکمل مستقل پتہ درج کریں"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "title_en": "Tenant Details",
+      "title_ur": "کرایہ دار کی تفصیلات",
+      "fields": [
+        {
+          "key": "tenant_name",
+          "label_en": "Tenant Name",
+          "label_ur": "کرایہ دار کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter tenant's full name",
+          "placeholder_ur": "کرایہ دار کا پورا نام درج کریں"
+        },
+        {
+          "key": "tenant_father_name",
+          "label_en": "Father's / Husband's Name",
+          "label_ur": "والد / شوہر کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter father's or husband's name",
+          "placeholder_ur": "والد یا شوہر کا نام درج کریں"
+        },
+        {
+          "key": "tenant_cnic",
+          "label_en": "CNIC Number",
+          "label_ur": "شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "tenant_address",
+          "label_en": "Permanent Address",
+          "label_ur": "مستقل پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete permanent address",
+          "placeholder_ur": "مکمل مستقل پتہ درج کریں"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "title_en": "Property Details",
+      "title_ur": "جائیداد کی تفصیلات",
+      "fields": [
+        {
+          "key": "property_address",
+          "label_en": "Property Address",
+          "label_ur": "جائیداد کا پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete property address",
+          "placeholder_ur": "جائیداد کا مکمل پتہ درج کریں"
+        },
+        {
+          "key": "property_type",
+          "label_en": "Property Type",
+          "label_ur": "جائیداد کی قسم",
+          "type": "select",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "options": [
+            { "value": "house", "label_en": "House", "label_ur": "مکان" },
+            { "value": "apartment", "label_en": "Apartment", "label_ur": "فلیٹ" },
+            { "value": "shop", "label_en": "Shop", "label_ur": "دکان" },
+            { "value": "office", "label_en": "Office", "label_ur": "دفتر" },
+            { "value": "plot", "label_en": "Plot", "label_ur": "پلاٹ" }
+          ],
+          "placeholder_en": "Select property type",
+          "placeholder_ur": "جائیداد کی قسم منتخب کریں"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "title_en": "Financial Terms",
+      "title_ur": "مالی شرائط",
+      "fields": [
+        {
+          "key": "monthly_rent",
+          "label_en": "Monthly Rent (PKR)",
+          "label_ur": "ماہانہ کرایہ (روپے)",
+          "type": "currency",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Enter monthly rent amount",
+          "placeholder_ur": "ماہانہ کرایہ کی رقم درج کریں"
+        },
+        {
+          "key": "security_deposit",
+          "label_en": "Security Deposit (PKR)",
+          "label_ur": "حفاظتی جمع رقم (روپے)",
+          "type": "currency",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Enter security deposit amount",
+          "placeholder_ur": "حفاظتی جمع رقم درج کریں"
+        },
+        {
+          "key": "due_day",
+          "label_en": "Rent Due Day of Month",
+          "label_ur": "کرایہ کی ادائیگی کی تاریخ",
+          "type": "number",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "e.g. 1, 5, 10",
+          "placeholder_ur": "مثلاً 1، 5، 10"
+        },
+        {
+          "key": "start_date",
+          "label_en": "Agreement Start Date",
+          "label_ur": "معاہدے کی تاریخ آغاز",
+          "type": "date",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Select start date",
+          "placeholder_ur": "تاریخ آغاز منتخب کریں"
+        },
+        {
+          "key": "duration_months",
+          "label_en": "Duration (Months)",
+          "label_ur": "مدت (مہینے)",
+          "type": "number",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "e.g. 6, 12, 24",
+          "placeholder_ur": "مثلاً 6، 12، 24"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "title_en": "Witnesses",
+      "title_ur": "گواہان",
+      "fields": [
+        {
+          "key": "witness_1_name",
+          "label_en": "First Witness Name",
+          "label_ur": "پہلے گواہ کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter first witness's full name",
+          "placeholder_ur": "پہلے گواہ کا پورا نام درج کریں"
+        },
+        {
+          "key": "witness_1_cnic",
+          "label_en": "First Witness CNIC",
+          "label_ur": "پہلے گواہ کا شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "witness_2_name",
+          "label_en": "Second Witness Name",
+          "label_ur": "دوسرے گواہ کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter second witness's full name",
+          "placeholder_ur": "دوسرے گواہ کا پورا نام درج کریں"
+        },
+        {
+          "key": "witness_2_cnic",
+          "label_en": "Second Witness CNIC",
+          "label_ur": "دوسرے گواہ کا شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        }
+      ]
+    }
+  ]
+}

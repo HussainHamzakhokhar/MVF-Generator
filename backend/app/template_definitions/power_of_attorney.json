@@ -1,0 +1,244 @@
+{
+  "slug": "power_of_attorney",
+  "name_en": "Power of Attorney",
+  "name_ur": "مختار نامہ",
+  "description_en": "A legal document authorizing a person to act on behalf of another in legal, financial, or property matters in Pakistan.",
+  "description_ur": "پاکستان میں قانونی، مالی یا جائیداد کے معاملات میں کسی شخص کو دوسرے کی طرف سے کام کرنے کا اختیار دینے والی قانونی دستاویز۔",
+  "category": "personal",
+  "stamp_value_pkr": 50,
+  "steps": [
+    {
+      "step": 1,
+      "title_en": "Principal Details",
+      "title_ur": "مؤکل کی تفصیلات",
+      "fields": [
+        {
+          "key": "principal_name",
+          "label_en": "Principal Name",
+          "label_ur": "مؤکل کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter principal's full name",
+          "placeholder_ur": "مؤکل کا پورا نام درج کریں"
+        },
+        {
+          "key": "principal_father_name",
+          "label_en": "Father's / Husband's Name",
+          "label_ur": "والد / شوہر کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter father's or husband's name",
+          "placeholder_ur": "والد یا شوہر کا نام درج کریں"
+        },
+        {
+          "key": "principal_cnic",
+          "label_en": "CNIC Number",
+          "label_ur": "شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "principal_address",
+          "label_en": "Permanent Address",
+          "label_ur": "مستقل پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete permanent address",
+          "placeholder_ur": "مکمل مستقل پتہ درج کریں"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "title_en": "Attorney Details",
+      "title_ur": "مختار کی تفصیلات",
+      "fields": [
+        {
+          "key": "attorney_name",
+          "label_en": "Attorney Name",
+          "label_ur": "مختار کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter attorney's full name",
+          "placeholder_ur": "مختار کا پورا نام درج کریں"
+        },
+        {
+          "key": "attorney_cnic",
+          "label_en": "Attorney CNIC Number",
+          "label_ur": "مختار کا شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "attorney_address",
+          "label_en": "Attorney Address",
+          "label_ur": "مختار کا پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter attorney's complete address",
+          "placeholder_ur": "مختار کا مکمل پتہ درج کریں"
+        },
+        {
+          "key": "attorney_relationship",
+          "label_en": "Relationship with Principal",
+          "label_ur": "مؤکل سے تعلق",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "e.g. Son, Brother, Friend",
+          "placeholder_ur": "مثلاً بیٹا، بھائی، دوست"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "title_en": "Powers Granted",
+      "title_ur": "دیے گئے اختیارات",
+      "fields": [
+        {
+          "key": "powers_granted",
+          "label_en": "Type of Power of Attorney",
+          "label_ur": "مختار نامے کی قسم",
+          "type": "select",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "options": [
+            { "value": "general", "label_en": "General Power of Attorney", "label_ur": "عمومی مختار نامہ" },
+            { "value": "special", "label_en": "Special Power of Attorney", "label_ur": "خصوصی مختار نامہ" },
+            { "value": "property", "label_en": "Property Related", "label_ur": "جائیداد سے متعلق" },
+            { "value": "financial", "label_en": "Financial / Banking", "label_ur": "مالی / بینکنگ" },
+            { "value": "legal", "label_en": "Legal Proceedings", "label_ur": "قانونی کارروائی" }
+          ],
+          "placeholder_en": "Select type of powers granted",
+          "placeholder_ur": "دیے گئے اختیارات کی قسم منتخب کریں"
+        },
+        {
+          "key": "custom_powers",
+          "label_en": "Specific Powers Description",
+          "label_ur": "مخصوص اختیارات کی تفصیل",
+          "type": "textarea",
+          "required": false,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Describe specific powers being granted in detail",
+          "placeholder_ur": "دیے جانے والے مخصوص اختیارات کی تفصیل بیان کریں"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "title_en": "Scope and Validity",
+      "title_ur": "دائرہ کار اور مدت",
+      "fields": [
+        {
+          "key": "effective_date",
+          "label_en": "Effective Date",
+          "label_ur": "تاریخ نفاذ",
+          "type": "date",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Select effective date",
+          "placeholder_ur": "تاریخ نفاذ منتخب کریں"
+        },
+        {
+          "key": "expiry_date",
+          "label_en": "Expiry Date",
+          "label_ur": "تاریخ اختتام",
+          "type": "date",
+          "required": false,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Select expiry date (leave blank if indefinite)",
+          "placeholder_ur": "تاریخ اختتام منتخب کریں (غیر معینہ مدت کے لیے خالی چھوڑیں)"
+        },
+        {
+          "key": "geographic_scope",
+          "label_en": "Geographic Scope",
+          "label_ur": "جغرافیائی دائرہ کار",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "e.g. Within Lahore, Throughout Pakistan",
+          "placeholder_ur": "مثلاً لاہور کی حدود میں، پورے پاکستان میں"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "title_en": "Witnesses",
+      "title_ur": "گواہان",
+      "fields": [
+        {
+          "key": "witness_1_name",
+          "label_en": "First Witness Name",
+          "label_ur": "پہلے گواہ کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter first witness's full name",
+          "placeholder_ur": "پہلے گواہ کا پورا نام درج کریں"
+        },
+        {
+          "key": "witness_1_cnic",
+          "label_en": "First Witness CNIC",
+          "label_ur": "پہلے گواہ کا شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "witness_2_name",
+          "label_en": "Second Witness Name",
+          "label_ur": "دوسرے گواہ کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter second witness's full name",
+          "placeholder_ur": "دوسرے گواہ کا پورا نام درج کریں"
+        },
+        {
+          "key": "witness_2_cnic",
+          "label_en": "Second Witness CNIC",
+          "label_ur": "دوسرے گواہ کا شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        }
+      ]
+    }
+  ]
+}

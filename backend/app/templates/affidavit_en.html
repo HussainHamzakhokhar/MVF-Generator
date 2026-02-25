@@ -1,0 +1,80 @@
+{% extends "base_en.html" %}
+{% block content %}
+
+<div class="stamp-header">
+  <h1>AFFIDAVIT</h1>
+  <p>On Stamp Paper of Value Rs. <span class="field-value">{{ stamp_value_pkr | default('_______________') }}</span> /- (Pakistani Rupees)</p>
+</div>
+
+<p style="text-align: center; font-size: 11pt; margin-bottom: 20px;"><em>Before the Oath Commissioner / Notary Public</em></p>
+
+<h2>DEPONENT DETAILS</h2>
+<p>
+  I, <span class="field-value">{{ deponent_name | default('_______________') }}</span>,
+  Son/Daughter/Wife of <span class="field-value">{{ deponent_father_name | default('_______________') }}</span>,
+  holder of CNIC No. <span class="field-value">{{ deponent_cnic | default('_______________') }}</span>,
+  resident of <span class="field-value">{{ deponent_address | default('_______________') }}</span>,
+  do hereby solemnly affirm and state on oath as follows:
+</p>
+
+<h2>PURPOSE OF AFFIDAVIT</h2>
+<p>
+  This affidavit is being executed for the purpose of: <span class="field-value">{{ affidavit_purpose | default('_______________') }}</span>
+</p>
+
+<h2>STATEMENT ON OATH</h2>
+<div style="padding: 10px 20px; border-left: 3px solid #ccc; margin: 15px 0;">
+  {{ affidavit_body | default('_____________________________________________________________________________________________________________________________________________________________________________________________________________') }}
+</div>
+
+<h2>DECLARATION</h2>
+<ol class="clause-list">
+  <li>I, the Deponent above-named, do hereby solemnly affirm and declare that the contents of this Affidavit are true and correct to the best of my knowledge and belief.</li>
+
+  <li>Nothing material has been concealed or misrepresented herein. No part of this Affidavit is false and I am fully aware that making a false statement on oath is a criminal offence under the Pakistan Penal Code, 1860, and the Qanun-e-Shahadat Order, 1984.</li>
+
+  <li>I am executing this Affidavit voluntarily, without any coercion, undue influence, or pressure from any person or party.</li>
+
+  <li>I understand that this Affidavit may be used as evidence in any court of law or before any authority as may be required.</li>
+
+  <li>I am competent to make this Affidavit and there is no legal bar or prohibition on my part in executing the same.</li>
+</ol>
+
+<p><strong>VERIFICATION:</strong> Verified on oath that the contents of the above Affidavit are true and correct to the best of my knowledge and belief; nothing has been concealed therefrom.</p>
+
+<p>Verified at <span class="field-value">{{ verification_city | default('_______________') }}</span> on this <span class="field-value">{{ execution_date | default('_______________') }}</span>.</p>
+
+<div class="signature-block">
+  <div>
+    <div class="signature-line">
+      Deponent<br>
+      <span class="field-value">{{ deponent_name | default('_______________') }}</span><br>
+      CNIC: <span class="field-value">{{ deponent_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+  <div>
+    <div class="signature-line">
+      Oath Commissioner / Notary Public<br>
+      (Seal &amp; Stamp)
+    </div>
+  </div>
+</div>
+
+<div class="witnesses">
+  <h2>WITNESS</h2>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>Witness 1:</strong><br>
+        Name: <span class="field-value">{{ witness1_name | default('_______________') }}</span><br>
+        CNIC: <span class="field-value">{{ witness1_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">Signature</div>
+      </td>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        &nbsp;
+      </td>
+    </tr>
+  </table>
+</div>
+
+{% endblock %}

@@ -1,0 +1,112 @@
+{% extends "base_en.html" %}
+{% block content %}
+
+<div class="stamp-header">
+  <h1>SALE DEED</h1>
+  <p>On Stamp Paper of Value Rs. <span class="field-value">{{ stamp_value_pkr | default('_______________') }}</span> /- (Pakistani Rupees)</p>
+  <p>Executed on this date: <span class="field-value">{{ execution_date | default('_______________') }}</span></p>
+</div>
+
+<p>This Sale Deed ("Deed") is made and executed on <span class="field-value">{{ execution_date | default('_______________') }}</span>, between the following parties:</p>
+
+<h2>SELLER (Vendor / First Party)</h2>
+<p>
+  Name: <span class="field-value">{{ seller_name | default('_______________') }}</span><br>
+  Father's/Husband's Name: <span class="field-value">{{ seller_father_name | default('_______________') }}</span><br>
+  CNIC No.: <span class="field-value">{{ seller_cnic | default('_______________') }}</span><br>
+  Address: <span class="field-value">{{ seller_address | default('_______________') }}</span><br>
+  (Hereinafter referred to as the "Seller", which expression shall, where the context so permits, include his/her heirs, successors, legal representatives, and assigns.)
+</p>
+
+<h2>BUYER (Purchaser / Second Party)</h2>
+<p>
+  Name: <span class="field-value">{{ buyer_name | default('_______________') }}</span><br>
+  Father's/Husband's Name: <span class="field-value">{{ buyer_father_name | default('_______________') }}</span><br>
+  CNIC No.: <span class="field-value">{{ buyer_cnic | default('_______________') }}</span><br>
+  Address: <span class="field-value">{{ buyer_address | default('_______________') }}</span><br>
+  (Hereinafter referred to as the "Buyer", which expression shall, where the context so permits, include his/her heirs, successors, legal representatives, and assigns.)
+</p>
+
+<h2>PROPERTY DESCRIPTION</h2>
+<p>
+  Description: <span class="field-value">{{ property_description | default('_______________') }}</span><br>
+  Total Area: <span class="field-value">{{ property_area | default('_______________') }}</span> <span class="field-value">{{ area_unit | default('_______________') }}</span><br>
+  Khasra No. / Survey No.: <span class="field-value">{{ khasra_number | default('_______________') }}</span><br>
+  Location: <span class="field-value">{{ property_location | default('_______________') }}</span><br>
+  (Hereinafter referred to as the "Property".)
+</p>
+
+<h2>WHEREAS</h2>
+<ol class="clause-list">
+  <li>The Seller is the sole and absolute owner of the above-described Property and has clear, marketable title thereto, free from all encumbrances, liens, claims, and litigations.</li>
+  <li>The Seller has agreed to sell and the Buyer has agreed to purchase the said Property on the terms and conditions set forth hereinbelow.</li>
+  <li>The Seller has full legal authority and capacity to execute this Sale Deed and transfer the ownership of the Property to the Buyer.</li>
+</ol>
+
+<h2>NOW THIS DEED WITNESSES AS FOLLOWS</h2>
+<ol class="clause-list">
+  <li><strong>Sale Consideration:</strong> The total sale price of the Property has been mutually agreed upon at Rs. <span class="field-value">{{ sale_price | default('_______________') }}</span>/- (Pakistani Rupees) only.</li>
+
+  <li><strong>Advance Payment:</strong> An advance amount of Rs. <span class="field-value">{{ advance_paid | default('_______________') }}</span>/- (Pakistani Rupees) has been received by the Seller from the Buyer as earnest money, the receipt of which is hereby acknowledged by the Seller.</li>
+
+  <li><strong>Remaining Amount:</strong> The remaining balance of Rs. <span class="field-value">{{ remaining_amount | default('_______________') }}</span>/- (Pakistani Rupees) shall be paid by the Buyer to the Seller at the time of registration and transfer of the Property.</li>
+
+  <li><strong>Mode of Payment:</strong> The payment shall be made via <span class="field-value">{{ payment_mode | default('_______________') }}</span>.</li>
+
+  <li><strong>Transfer of Ownership:</strong> Upon receipt of the full sale consideration, the Seller hereby transfers, conveys, and assigns all rights, title, and interest in the said Property to the Buyer absolutely and unconditionally.</li>
+
+  <li><strong>Possession:</strong> The Seller shall hand over vacant and peaceful possession of the Property to the Buyer upon receipt of the full and final payment.</li>
+
+  <li><strong>Title Warranty:</strong> The Seller warrants that the Property is free from all encumbrances, mortgages, liens, attachments, charges, and any claims of any nature whatsoever. In case any defect in the title is found, the Seller shall be solely responsible for the same.</li>
+
+  <li><strong>Indemnity:</strong> The Seller hereby indemnifies the Buyer against any loss, damage, cost, or expense that may be incurred by the Buyer on account of any defect in the title of the Property.</li>
+
+  <li><strong>Registration:</strong> Both parties agree to cooperate in registering this Sale Deed with the relevant Sub-Registrar's office as required under the Registration Act, 1908. All registration charges and applicable stamp duty shall be borne as per mutual agreement.</li>
+
+  <li><strong>Mutation:</strong> The Seller shall cooperate in getting the mutation (intiqal) of the Property recorded in the name of the Buyer in the revenue records.</li>
+
+  <li><strong>Governing Law:</strong> This Sale Deed shall be governed by the Transfer of Property Act, 1882, the Registration Act, 1908, and other applicable laws of Pakistan.</li>
+
+  <li><strong>Dispute Resolution:</strong> Any disputes arising out of this Deed shall be settled amicably between the parties. Failing which, the matter shall be referred to the competent court of law having jurisdiction.</li>
+</ol>
+
+<p><strong>IN WITNESS WHEREOF</strong>, the parties hereto have set their respective hands and signatures on this Sale Deed on the day, month, and year first above written, in the presence of the undersigned witnesses.</p>
+
+<div class="signature-block">
+  <div>
+    <div class="signature-line">
+      Seller<br>
+      <span class="field-value">{{ seller_name | default('_______________') }}</span><br>
+      CNIC: <span class="field-value">{{ seller_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+  <div>
+    <div class="signature-line">
+      Buyer<br>
+      <span class="field-value">{{ buyer_name | default('_______________') }}</span><br>
+      CNIC: <span class="field-value">{{ buyer_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+</div>
+
+<div class="witnesses">
+  <h2>WITNESSES</h2>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>Witness 1:</strong><br>
+        Name: <span class="field-value">{{ witness1_name | default('_______________') }}</span><br>
+        CNIC: <span class="field-value">{{ witness1_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">Signature</div>
+      </td>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>Witness 2:</strong><br>
+        Name: <span class="field-value">{{ witness2_name | default('_______________') }}</span><br>
+        CNIC: <span class="field-value">{{ witness2_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">Signature</div>
+      </td>
+    </tr>
+  </table>
+</div>
+
+{% endblock %}

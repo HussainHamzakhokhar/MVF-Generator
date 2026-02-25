@@ -1,0 +1,112 @@
+{% extends "base_ur.html" %}
+{% block content %}
+
+<div class="stamp-header">
+  <h1>فروخت نامہ</h1>
+  <p>سٹیمپ پیپر مالیت بابت روپے <span class="field-value">{{ stamp_value_pkr | default('_______________') }}</span>/- (پاکستانی روپے)</p>
+  <p>بتاریخ: <span class="field-value">{{ execution_date | default('_______________') }}</span></p>
+</div>
+
+<p>یہ فروخت نامہ بتاریخ <span class="field-value">{{ execution_date | default('_______________') }}</span> کو درج ذیل فریقین کے مابین تحریر و تنفیذ کیا گیا:</p>
+
+<h2>فریق اول (فروخت کنندہ)</h2>
+<p>
+  نام: <span class="field-value">{{ seller_name_urdu | default('_______________') }}</span><br>
+  ولدیت/شوہر: <span class="field-value">{{ seller_father_name_urdu | default('_______________') }}</span><br>
+  شناختی کارڈ نمبر: <span class="field-value">{{ seller_cnic | default('_______________') }}</span><br>
+  پتہ: <span class="field-value">{{ seller_address_urdu | default('_______________') }}</span><br>
+  (جسے آئندہ اس دستاویز میں "بائع / فروخت کنندہ" کہا جائے گا، جس اصطلاح میں جہاں سیاق و سباق اجازت دے، اس کے ورثاء، جانشین، قانونی نمائندگان اور نامزد شامل ہوں گے۔)
+</p>
+
+<h2>فریق دوم (خریدار)</h2>
+<p>
+  نام: <span class="field-value">{{ buyer_name_urdu | default('_______________') }}</span><br>
+  ولدیت/شوہر: <span class="field-value">{{ buyer_father_name_urdu | default('_______________') }}</span><br>
+  شناختی کارڈ نمبر: <span class="field-value">{{ buyer_cnic | default('_______________') }}</span><br>
+  پتہ: <span class="field-value">{{ buyer_address_urdu | default('_______________') }}</span><br>
+  (جسے آئندہ اس دستاویز میں "مشتری / خریدار" کہا جائے گا، جس اصطلاح میں جہاں سیاق و سباق اجازت دے، اس کے ورثاء، جانشین، قانونی نمائندگان اور نامزد شامل ہوں گے۔)
+</p>
+
+<h2>تفصیلات جائیداد</h2>
+<p>
+  تفصیل: <span class="field-value">{{ property_description_urdu | default('_______________') }}</span><br>
+  کل رقبہ: <span class="field-value">{{ property_area | default('_______________') }}</span> <span class="field-value">{{ area_unit | default('_______________') }}</span><br>
+  خسرہ نمبر / سروے نمبر: <span class="field-value">{{ khasra_number | default('_______________') }}</span><br>
+  مقام: <span class="field-value">{{ property_location_urdu | default('_______________') }}</span><br>
+  (جسے آئندہ "جائیداد" کہا جائے گا۔)
+</p>
+
+<h2>چونکہ</h2>
+<ol class="clause-list">
+  <li>فروخت کنندہ مذکورہ بالا جائیداد کا واحد اور مکمل مالک ہے اور اس کے پاس واضح اور قابل فروخت حق ملکیت ہے، جو تمام بوجھ، حقوق، دعووں اور مقدمات سے پاک ہے۔</li>
+  <li>فروخت کنندہ نے مذکورہ جائیداد فروخت کرنے اور خریدار نے خریدنے پر درج ذیل شرائط و ضوابط کے مطابق رضامندی ظاہر کی ہے۔</li>
+  <li>فروخت کنندہ کو اس فروخت نامے پر عمل درآمد کرنے اور جائیداد کی ملکیت خریدار کو منتقل کرنے کا مکمل قانونی اختیار اور اہلیت حاصل ہے۔</li>
+</ol>
+
+<h2>اب یہ فروخت نامہ گواہی دیتا ہے کہ</h2>
+<ol class="clause-list">
+  <li><strong>قیمت فروخت:</strong> جائیداد کی کل قیمت فروخت باہمی رضامندی سے <span class="field-value">{{ sale_price | default('_______________') }}</span>/- روپے (پاکستانی روپے) مقرر کی گئی ہے۔</li>
+
+  <li><strong>بیعانہ / پیشگی ادائیگی:</strong> فروخت کنندہ نے خریدار سے <span class="field-value">{{ advance_paid | default('_______________') }}</span>/- روپے (پاکستانی روپے) بطور بیعانہ وصول کیے ہیں، جس کی وصولی کا فروخت کنندہ اقرار کرتا ہے۔</li>
+
+  <li><strong>بقایا رقم:</strong> بقایا رقم <span class="field-value">{{ remaining_amount | default('_______________') }}</span>/- روپے (پاکستانی روپے) خریدار جائیداد کی رجسٹریشن اور منتقلی کے وقت فروخت کنندہ کو ادا کرے گا۔</li>
+
+  <li><strong>طریقہ ادائیگی:</strong> ادائیگی <span class="field-value">{{ payment_mode | default('_______________') }}</span> کے ذریعے کی جائے گی۔</li>
+
+  <li><strong>منتقلی ملکیت:</strong> مکمل قیمت فروخت کی وصولی پر فروخت کنندہ بذریعہ ہذا مذکورہ جائیداد میں تمام حقوق، ملکیت اور مفاد خریدار کو مکمل اور غیر مشروط طور پر منتقل کرتا ہے۔</li>
+
+  <li><strong>قبضہ:</strong> فروخت کنندہ مکمل اور حتمی ادائیگی کی وصولی پر جائیداد کا خالی اور پرامن قبضہ خریدار کو حوالے کرے گا۔</li>
+
+  <li><strong>حق ملکیت کی ضمانت:</strong> فروخت کنندہ ضمانت دیتا ہے کہ جائیداد تمام بوجھ، رہن، حقوق، قرقی، چارجز اور کسی بھی نوعیت کے دعووں سے پاک ہے۔ اگر حق ملکیت میں کوئی نقص پایا جائے تو فروخت کنندہ ذمہ دار ہوگا۔</li>
+
+  <li><strong>تاوان:</strong> فروخت کنندہ بذریعہ ہذا خریدار کو جائیداد کے حق ملکیت میں کسی نقص کی وجہ سے ہونے والے کسی بھی نقصان، ضرر، لاگت یا خرچے کے خلاف تاوان دیتا ہے۔</li>
+
+  <li><strong>رجسٹریشن:</strong> دونوں فریقین اس فروخت نامے کو رجسٹریشن ایکٹ ۱۹۰۸ کے تحت متعلقہ سب رجسٹرار کے دفتر میں رجسٹر کرانے میں تعاون کریں گے۔ رجسٹریشن کے اخراجات اور قابل اطلاق سٹیمپ ڈیوٹی باہمی معاہدے کے مطابق برداشت کی جائے گی۔</li>
+
+  <li><strong>انتقال:</strong> فروخت کنندہ خریدار کے نام پر محکمہ مال کے ریکارڈ میں جائیداد کا انتقال درج کرانے میں تعاون کرے گا۔</li>
+
+  <li><strong>حاکم قانون:</strong> یہ فروخت نامہ قانون انتقال جائیداد ۱۸۸۲، رجسٹریشن ایکٹ ۱۹۰۸ اور پاکستان کے دیگر قابل اطلاق قوانین کے تحت ہوگا۔</li>
+
+  <li><strong>تصفیہ تنازعات:</strong> اس فروخت نامے سے پیدا ہونے والا کوئی بھی تنازعہ فریقین کے مابین خوش اسلوبی سے حل کیا جائے گا۔ بصورت دیگر معاملہ مجاز عدالت میں پیش کیا جائے گا۔</li>
+</ol>
+
+<p><strong>بایں ہذا شہادت</strong>، فریقین نے زیر دستخط گواہان کی موجودگی میں مندرجہ بالا تاریخ کو اس فروخت نامے پر اپنے دستخط ثبت کیے ہیں۔</p>
+
+<div class="signature-block">
+  <div>
+    <div class="signature-line">
+      فروخت کنندہ<br>
+      <span class="field-value">{{ seller_name_urdu | default('_______________') }}</span><br>
+      شناختی کارڈ: <span class="field-value">{{ seller_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+  <div>
+    <div class="signature-line">
+      خریدار<br>
+      <span class="field-value">{{ buyer_name_urdu | default('_______________') }}</span><br>
+      شناختی کارڈ: <span class="field-value">{{ buyer_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+</div>
+
+<div class="witnesses">
+  <h2>گواہان</h2>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>گواہ نمبر ۱:</strong><br>
+        نام: <span class="field-value">{{ witness1_name_urdu | default('_______________') }}</span><br>
+        شناختی کارڈ: <span class="field-value">{{ witness1_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">دستخط</div>
+      </td>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>گواہ نمبر ۲:</strong><br>
+        نام: <span class="field-value">{{ witness2_name_urdu | default('_______________') }}</span><br>
+        شناختی کارڈ: <span class="field-value">{{ witness2_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">دستخط</div>
+      </td>
+    </tr>
+  </table>
+</div>
+
+{% endblock %}

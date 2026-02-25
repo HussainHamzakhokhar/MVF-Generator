@@ -1,0 +1,106 @@
+{% extends "base_en.html" %}
+{% block content %}
+
+<div class="stamp-header">
+  <h1>RENTAL AGREEMENT</h1>
+  <p>On Stamp Paper of Value Rs. <span class="field-value">{{ stamp_value_pkr | default('_______________') }}</span> /- (Pakistani Rupees)</p>
+  <p>Executed on this date: <span class="field-value">{{ lease_start_date | default('_______________') }}</span></p>
+</div>
+
+<p>This Rental Agreement ("Agreement") is made and entered into on <span class="field-value">{{ lease_start_date | default('_______________') }}</span>, between the following parties:</p>
+
+<h2>FIRST PARTY (Landlord)</h2>
+<p>
+  Name: <span class="field-value">{{ landlord_name | default('_______________') }}</span><br>
+  Father's/Husband's Name: <span class="field-value">{{ landlord_father_name | default('_______________') }}</span><br>
+  CNIC No.: <span class="field-value">{{ landlord_cnic | default('_______________') }}</span><br>
+  Address: <span class="field-value">{{ landlord_address | default('_______________') }}</span><br>
+  (Hereinafter referred to as the "Landlord", which expression shall, where the context so permits, include his/her heirs, successors, legal representatives, and assigns.)
+</p>
+
+<h2>SECOND PARTY (Tenant)</h2>
+<p>
+  Name: <span class="field-value">{{ tenant_name | default('_______________') }}</span><br>
+  Father's/Husband's Name: <span class="field-value">{{ tenant_father_name | default('_______________') }}</span><br>
+  CNIC No.: <span class="field-value">{{ tenant_cnic | default('_______________') }}</span><br>
+  Address: <span class="field-value">{{ tenant_address | default('_______________') }}</span><br>
+  (Hereinafter referred to as the "Tenant", which expression shall, where the context so permits, include his/her heirs, successors, legal representatives, and assigns.)
+</p>
+
+<h2>PROPERTY DETAILS</h2>
+<p>
+  The Landlord hereby lets out and the Tenant hereby takes on rent the following property:<br>
+  Property Address: <span class="field-value">{{ property_address | default('_______________') }}</span><br>
+  Property Type: <span class="field-value">{{ property_type | default('_______________') }}</span><br>
+  (Hereinafter referred to as the "Premises".)
+</p>
+
+<h2>TERMS AND CONDITIONS</h2>
+<ol class="clause-list">
+  <li><strong>Rent:</strong> The monthly rent of the said Premises is agreed at Rs. <span class="field-value">{{ monthly_rent | default('_______________') }}</span>/- (Pakistani Rupees) payable on or before the <span class="field-value">{{ payment_due_day | default('_______________') }}</span> of each calendar month.</li>
+
+  <li><strong>Security Deposit:</strong> The Tenant has deposited a sum of Rs. <span class="field-value">{{ security_deposit | default('_______________') }}</span>/- (Pakistani Rupees) as security deposit with the Landlord. This amount shall be refunded to the Tenant upon vacating the Premises, subject to deduction for any damages, unpaid rent, or outstanding utility bills.</li>
+
+  <li><strong>Duration of Lease:</strong> This Agreement shall be valid for a period of <span class="field-value">{{ lease_duration_months | default('_______________') }}</span> months commencing from <span class="field-value">{{ lease_start_date | default('_______________') }}</span>. Upon expiry, the Agreement may be renewed by mutual written consent of both parties.</li>
+
+  <li><strong>Purpose of Use:</strong> The Tenant shall use the Premises solely for residential/commercial purposes as agreed and shall not use or permit the Premises to be used for any unlawful or immoral purpose.</li>
+
+  <li><strong>Maintenance and Repairs:</strong> Minor repairs and day-to-day maintenance of the Premises shall be the responsibility of the Tenant. Major structural repairs shall be borne by the Landlord.</li>
+
+  <li><strong>Utility Bills:</strong> All utility charges including electricity, gas, water, and telephone bills shall be borne and paid by the Tenant during the tenancy period.</li>
+
+  <li><strong>Sub-Letting:</strong> The Tenant shall not sub-let, assign, or transfer the whole or any part of the Premises to any third party without the prior written consent of the Landlord.</li>
+
+  <li><strong>Alterations:</strong> The Tenant shall not make any structural alterations or additions to the Premises without the prior written consent of the Landlord.</li>
+
+  <li><strong>Vacating Notice:</strong> Either party wishing to terminate this Agreement shall give at least one (1) month prior written notice to the other party.</li>
+
+  <li><strong>Default in Payment:</strong> In case of non-payment of rent for two consecutive months, the Landlord shall have the right to terminate this Agreement and recover possession of the Premises.</li>
+
+  <li><strong>Condition of Premises:</strong> The Tenant shall maintain the Premises in good and habitable condition and shall return the Premises in the same condition as it was at the time of possession, subject to reasonable wear and tear.</li>
+
+  <li><strong>Dispute Resolution:</strong> Any disputes arising out of this Agreement shall be settled amicably between the parties. Failing which, the matter shall be referred to the competent court of law having jurisdiction.</li>
+
+  <li><strong>Governing Law:</strong> This Agreement shall be governed by the laws of Pakistan, including the relevant provincial tenancy laws and regulations.</li>
+</ol>
+
+<p>Both parties have read, understood, and agreed to the above terms and conditions. This Agreement has been executed in good faith and signed in the presence of the undersigned witnesses.</p>
+
+<div class="signature-block">
+  <div>
+    <div class="signature-line">
+      Landlord<br>
+      <span class="field-value">{{ landlord_name | default('_______________') }}</span><br>
+      CNIC: <span class="field-value">{{ landlord_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+  <div>
+    <div class="signature-line">
+      Tenant<br>
+      <span class="field-value">{{ tenant_name | default('_______________') }}</span><br>
+      CNIC: <span class="field-value">{{ tenant_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+</div>
+
+<div class="witnesses">
+  <h2>WITNESSES</h2>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>Witness 1:</strong><br>
+        Name: <span class="field-value">{{ witness1_name | default('_______________') }}</span><br>
+        CNIC: <span class="field-value">{{ witness1_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">Signature</div>
+      </td>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>Witness 2:</strong><br>
+        Name: <span class="field-value">{{ witness2_name | default('_______________') }}</span><br>
+        CNIC: <span class="field-value">{{ witness2_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">Signature</div>
+      </td>
+    </tr>
+  </table>
+</div>
+
+{% endblock %}

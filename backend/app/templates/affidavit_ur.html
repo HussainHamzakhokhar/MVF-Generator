@@ -1,0 +1,80 @@
+{% extends "base_ur.html" %}
+{% block content %}
+
+<div class="stamp-header">
+  <h1>حلف نامہ</h1>
+  <p>سٹیمپ پیپر مالیت بابت روپے <span class="field-value">{{ stamp_value_pkr | default('_______________') }}</span>/- (پاکستانی روپے)</p>
+</div>
+
+<p style="text-align: center; font-size: 11pt; margin-bottom: 20px;"><em>بسم اللہ الرحمن الرحیم — بحضور حلف کمشنر / نوٹری پبلک</em></p>
+
+<h2>تفصیلات حلف دہندہ</h2>
+<p>
+  میں، <span class="field-value">{{ deponent_name_urdu | default('_______________') }}</span>،
+  ولد/بنت/زوجہ <span class="field-value">{{ deponent_father_name_urdu | default('_______________') }}</span>،
+  حامل شناختی کارڈ نمبر <span class="field-value">{{ deponent_cnic | default('_______________') }}</span>،
+  ساکن <span class="field-value">{{ deponent_address_urdu | default('_______________') }}</span>،
+  حلفیہ طور پر بیان کرتا/کرتی ہوں کہ:
+</p>
+
+<h2>مقصد حلف نامہ</h2>
+<p>
+  یہ حلف نامہ مندرجہ ذیل مقصد کے لیے تحریر کیا جا رہا ہے: <span class="field-value">{{ affidavit_purpose_urdu | default('_______________') }}</span>
+</p>
+
+<h2>حلفیہ بیان</h2>
+<div style="padding: 10px 20px; border-right: 3px solid #ccc; margin: 15px 0;">
+  {{ affidavit_body_urdu | default('_____________________________________________________________________________________________________________________________________________________________________________________________________________') }}
+</div>
+
+<h2>اعلان</h2>
+<ol class="clause-list">
+  <li>میں، مندرجہ بالا حلف دہندہ، حلفیہ طور پر تصدیق اور اعلان کرتا/کرتی ہوں کہ اس حلف نامے کے مندرجات میری بہترین معلومات اور یقین کے مطابق درست اور صحیح ہیں۔</li>
+
+  <li>اس میں کوئی اہم بات چھپائی یا غلط بیانی نہیں کی گئی ہے۔ اس حلف نامے کا کوئی حصہ جھوٹا نہیں ہے اور مجھے پوری طرح معلوم ہے کہ حلف پر جھوٹا بیان دینا پاکستان تعزیرات ۱۸۶۰ اور قانون شہادت آرڈر ۱۹۸۴ کے تحت فوجداری جرم ہے۔</li>
+
+  <li>میں یہ حلف نامہ اپنی آزاد مرضی سے تحریر کر رہا/رہی ہوں، کسی شخص یا فریق کی جانب سے کسی جبر، ناجائز اثر و رسوخ یا دباؤ کے بغیر۔</li>
+
+  <li>مجھے معلوم ہے کہ یہ حلف نامہ کسی بھی عدالت یا کسی بھی اتھارٹی کے سامنے بطور شہادت استعمال کیا جا سکتا ہے۔</li>
+
+  <li>میں اس حلف نامے کو تحریر کرنے کا اہل ہوں اور اسے تحریر کرنے میں میری جانب سے کوئی قانونی رکاوٹ یا ممانعت نہیں ہے۔</li>
+</ol>
+
+<p><strong>تصدیق:</strong> حلفیہ طور پر تصدیق کیا جاتا ہے کہ مندرجہ بالا حلف نامے کے مندرجات میری بہترین معلومات اور یقین کے مطابق درست اور صحیح ہیں؛ اس میں کچھ بھی نہیں چھپایا گیا۔</p>
+
+<p>بمقام <span class="field-value">{{ verification_city | default('_______________') }}</span> بتاریخ <span class="field-value">{{ execution_date | default('_______________') }}</span> تصدیق شدہ۔</p>
+
+<div class="signature-block">
+  <div>
+    <div class="signature-line">
+      حلف دہندہ<br>
+      <span class="field-value">{{ deponent_name_urdu | default('_______________') }}</span><br>
+      شناختی کارڈ: <span class="field-value">{{ deponent_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+  <div>
+    <div class="signature-line">
+      حلف کمشنر / نوٹری پبلک<br>
+      (مہر و دستخط)
+    </div>
+  </div>
+</div>
+
+<div class="witnesses">
+  <h2>گواہ</h2>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>گواہ نمبر ۱:</strong><br>
+        نام: <span class="field-value">{{ witness1_name_urdu | default('_______________') }}</span><br>
+        شناختی کارڈ: <span class="field-value">{{ witness1_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">دستخط</div>
+      </td>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        &nbsp;
+      </td>
+    </tr>
+  </table>
+</div>
+
+{% endblock %}

@@ -1,0 +1,129 @@
+{
+  "slug": "affidavit",
+  "name_en": "Affidavit",
+  "name_ur": "حلف نامہ",
+  "description_en": "A sworn written statement of facts used as evidence in legal proceedings in Pakistan.",
+  "description_ur": "پاکستان میں قانونی کارروائیوں میں بطور ثبوت استعمال ہونے والا حلفی تحریری بیان۔",
+  "category": "personal",
+  "stamp_value_pkr": 20,
+  "steps": [
+    {
+      "step": 1,
+      "title_en": "Deponent Details",
+      "title_ur": "حلف بردار کی تفصیلات",
+      "fields": [
+        {
+          "key": "deponent_name",
+          "label_en": "Deponent Name",
+          "label_ur": "حلف بردار کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter deponent's full name",
+          "placeholder_ur": "حلف بردار کا پورا نام درج کریں"
+        },
+        {
+          "key": "deponent_father_name",
+          "label_en": "Father's / Husband's Name",
+          "label_ur": "والد / شوہر کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter father's or husband's name",
+          "placeholder_ur": "والد یا شوہر کا نام درج کریں"
+        },
+        {
+          "key": "deponent_cnic",
+          "label_en": "CNIC Number",
+          "label_ur": "شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "deponent_address",
+          "label_en": "Permanent Address",
+          "label_ur": "مستقل پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete permanent address",
+          "placeholder_ur": "مکمل مستقل پتہ درج کریں"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "title_en": "Affidavit Content",
+      "title_ur": "حلف نامے کا مضمون",
+      "fields": [
+        {
+          "key": "purpose",
+          "label_en": "Purpose of Affidavit",
+          "label_ur": "حلف نامے کا مقصد",
+          "type": "select",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "options": [
+            { "value": "general", "label_en": "General Affidavit", "label_ur": "عمومی حلف نامہ" },
+            { "value": "name_change", "label_en": "Name Change", "label_ur": "تبدیلی نام" },
+            { "value": "lost_document", "label_en": "Lost Document", "label_ur": "گمشدہ دستاویز" },
+            { "value": "inheritance", "label_en": "Inheritance / Succession", "label_ur": "وراثت" },
+            { "value": "other", "label_en": "Other", "label_ur": "دیگر" }
+          ],
+          "placeholder_en": "Select purpose of affidavit",
+          "placeholder_ur": "حلف نامے کا مقصد منتخب کریں"
+        },
+        {
+          "key": "affidavit_body",
+          "label_en": "Affidavit Statement",
+          "label_ur": "حلف نامے کا بیان",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "I solemnly declare that...",
+          "placeholder_ur": "میں حلفاً بیان کرتا / کرتی ہوں کہ..."
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "title_en": "Witness",
+      "title_ur": "گواہ",
+      "fields": [
+        {
+          "key": "witness_1_name",
+          "label_en": "Witness Name",
+          "label_ur": "گواہ کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter witness's full name",
+          "placeholder_ur": "گواہ کا پورا نام درج کریں"
+        },
+        {
+          "key": "witness_1_cnic",
+          "label_en": "Witness CNIC",
+          "label_ur": "گواہ کا شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        }
+      ]
+    }
+  ]
+}

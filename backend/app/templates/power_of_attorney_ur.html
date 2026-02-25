@@ -1,0 +1,123 @@
+{% extends "base_ur.html" %}
+{% block content %}
+
+<div class="stamp-header">
+  <h1>مختار نامہ</h1>
+  <p>سٹیمپ پیپر مالیت بابت روپے <span class="field-value">{{ stamp_value_pkr | default('_______________') }}</span>/- (پاکستانی روپے)</p>
+  <p>بتاریخ: <span class="field-value">{{ effective_date | default('_______________') }}</span></p>
+</div>
+
+<h2>فریق اول — موکل (مختار کنندہ)</h2>
+<p>
+  نام: <span class="field-value">{{ principal_name_urdu | default('_______________') }}</span><br>
+  ولدیت/شوہر: <span class="field-value">{{ principal_father_name_urdu | default('_______________') }}</span><br>
+  شناختی کارڈ نمبر: <span class="field-value">{{ principal_cnic | default('_______________') }}</span><br>
+  پتہ: <span class="field-value">{{ principal_address_urdu | default('_______________') }}</span><br>
+  (جسے آئندہ اس دستاویز میں "موکل" یا "مختار کنندہ" کہا جائے گا، جس اصطلاح میں جہاں سیاق و سباق اجازت دے، اس کے ورثاء، جانشین، قانونی نمائندگان اور نامزد شامل ہوں گے۔)
+</p>
+
+<h2>فریق دوم — مختار (وکیل)</h2>
+<p>
+  نام: <span class="field-value">{{ attorney_name_urdu | default('_______________') }}</span><br>
+  ولدیت/شوہر: <span class="field-value">{{ attorney_father_name_urdu | default('_______________') }}</span><br>
+  شناختی کارڈ نمبر: <span class="field-value">{{ attorney_cnic | default('_______________') }}</span><br>
+  پتہ: <span class="field-value">{{ attorney_address_urdu | default('_______________') }}</span><br>
+  (جسے آئندہ اس دستاویز میں "مختار" یا "وکیل" کہا جائے گا، جس اصطلاح میں جہاں سیاق و سباق اجازت دے، اس کے ورثاء، جانشین، قانونی نمائندگان اور نامزد شامل ہوں گے۔)
+</p>
+
+<h2>تمہید</h2>
+<p>سب لوگ جو اس دستاویز کو دیکھیں جان لیں کہ میں، مندرجہ بالا موکل، بذریعہ ہذا مندرجہ بالا مختار کو اپنا حقیقی اور قانونی مختار مقرر، نامزد اور مجاز کرتا/کرتی ہوں کہ وہ میری جانب سے اور میرے نام سے مکمل اختیار اور حق کے ساتھ مندرجہ ذیل تمام یا کوئی بھی کام سرانجام دے:</p>
+
+<h2>دیے گئے اختیارات</h2>
+<ol class="clause-list">
+  {% if powers_granted %}
+    {% for power in powers_granted %}
+      <li>{{ power }}</li>
+    {% endfor %}
+  {% else %}
+    <li><span class="field-value">{{ geographic_scope | default('پاکستان') }}</span> کی حدود میں واقع میری تمام منقولہ اور غیر منقولہ جائیدادوں کا انتظام، نظم و نسق اور دیکھ بھال کرنا۔</li>
+    <li>میری جانب سے ضروری یا مناسب تمام دستاویزات، معاہدے، فروخت نامے، ٹھیکے اور آلات پر عمل درآمد، دستخط اور ترسیل کرنا۔</li>
+    <li>کسی بھی عدالت، ٹربیونل، اتھارٹی یا سرکاری محکمے میں پیش ہونا اور میری جانب سے کوئی بھی مقدمہ، کیس، درخواست یا کارروائی دائر، پیروی، دفاع، سمجھوتہ یا واپس لینا۔</li>
+    <li>کرایے، منافع، لابانش اور تمام دیگر واجب الادا رقوم جو کسی بھی شخص، فرم، کمپنی یا اتھارٹی سے مجھے ملنی ہوں وصول کرنا۔</li>
+    <li>میرے بینک کھاتے چلانا، بشمول رقم جمع کرانا، نکالنا اور منتقل کرنا، اور چیک، ڈرافٹ اور دیگر بینکاری آلات پر دستخط کرنا۔</li>
+    <li>میری کسی بھی منقولہ یا غیر منقولہ جائیداد کو فروخت، خرید، رہن، کرایے پر دینا، تبادلہ یا بصورت دیگر معاملات کرنا۔</li>
+    <li>کسی بھی محکمہ مال کے سامنے میری نمائندگی کرنا اور میری جانب سے کوئی لائسنس، اجازت نامہ یا رجسٹریشن حاصل کرنا یا واپس کرنا۔</li>
+    <li>کسی ملازم، ایجنٹ یا کارکن کو مقرر، ملازم رکھنا یا برخاست کرنا اور ان کی ملازمت کی شرائط اور معاوضہ مقرر کرنا۔</li>
+  {% endif %}
+</ol>
+
+{% if custom_powers %}
+<h2>اضافی خصوصی اختیارات</h2>
+<p>{{ custom_powers }}</p>
+{% endif %}
+
+<h2>شرائط و ضوابط</h2>
+<ol class="clause-list">
+  <li><strong>تاریخ نفاذ:</strong> یہ مختار نامہ بتاریخ <span class="field-value">{{ effective_date | default('_______________') }}</span> سے نافذ العمل ہوگا۔</li>
+
+  <li><strong>مدت:</strong> یہ مختار نامہ <span class="field-value">{{ expiry_date | default('موکل کی جانب سے منسوخی تک') }}</span> تک قائم و دائم رہے گا، جب تک کہ موکل اسے پہلے منسوخ نہ کر دے۔</li>
+
+  <li><strong>جغرافیائی دائرہ کار:</strong> یہاں دیے گئے اختیارات <span class="field-value">{{ geographic_scope | default('پاکستان کی سرزمین') }}</span> کے اندر استعمال کیے جا سکیں گے۔</li>
+
+  <li><strong>نیک نیتی:</strong> مختار یہاں دیے گئے اختیارات نیک نیتی سے، مناسب احتیاط سے اور موکل کے بہترین مفاد میں استعمال کرے گا۔</li>
+
+  <li><strong>جوابدہی:</strong> مختار موکل کی جانب سے کیے گئے تمام لین دین کا مناسب حساب رکھے گا اور جب بھی موکل کی جانب سے مطالبہ ہو حساب پیش کرے گا۔</li>
+
+  <li><strong>عدم منتقلی:</strong> مختار یہاں دیے گئے اختیارات کسی دوسرے شخص کو تفویض یا منتقل نہیں کرے گا جب تک کہ موکل تحریری طور پر مجاز نہ کرے۔</li>
+
+  <li><strong>منسوخی:</strong> موکل کو کسی بھی وقت مختار کو تحریری نوٹس دے کر اس مختار نامے کو منسوخ کرنے کا حق حاصل ہے۔ ایسی منسوخی مختار کو نوٹس ملنے کی تاریخ سے نافذ ہوگی۔</li>
+
+  <li><strong>تاوان:</strong> موکل بذریعہ ہذا مختار کے ذریعے یہاں دیے گئے اختیارات کے استعمال میں کیے گئے تمام قانونی اعمال کی توثیق اور تصدیق کرنے پر رضامند ہے۔</li>
+
+  <li><strong>حاکم قانون:</strong> یہ مختار نامہ پاور آف اٹارنی ایکٹ ۱۸۸۲ اور پاکستان کے دیگر قابل اطلاق قوانین کے تحت ہوگا۔</li>
+</ol>
+
+<p><strong>بایں ہذا شہادت</strong>، میں، موکل، نے زیر دستخط گواہان کی موجودگی میں مندرجہ بالا تاریخ کو اس مختار نامے پر عمل درآمد کیا ہے۔</p>
+
+<div class="signature-block">
+  <div>
+    <div class="signature-line">
+      موکل (مختار کنندہ)<br>
+      <span class="field-value">{{ principal_name_urdu | default('_______________') }}</span><br>
+      شناختی کارڈ: <span class="field-value">{{ principal_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+  <div>
+    <div class="signature-line">
+      مختار (وکیل)<br>
+      <span class="field-value">{{ attorney_name_urdu | default('_______________') }}</span><br>
+      شناختی کارڈ: <span class="field-value">{{ attorney_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+</div>
+
+<div class="witnesses">
+  <h2>گواہان</h2>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>گواہ نمبر ۱:</strong><br>
+        نام: <span class="field-value">{{ witness1_name_urdu | default('_______________') }}</span><br>
+        شناختی کارڈ: <span class="field-value">{{ witness1_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">دستخط</div>
+      </td>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>گواہ نمبر ۲:</strong><br>
+        نام: <span class="field-value">{{ witness2_name_urdu | default('_______________') }}</span><br>
+        شناختی کارڈ: <span class="field-value">{{ witness2_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">دستخط</div>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div style="margin-top: 40px; text-align: center; border-top: 2px solid #000; padding-top: 15px;">
+  <p><strong>تصدیق بذریعہ حلف کمشنر / نوٹری پبلک</strong></p>
+  <p>بتاریخ <span class="field-value">{{ effective_date | default('_______________') }}</span> تصدیق شدہ۔</p>
+  <div class="signature-line" style="margin: 30px auto;">
+    حلف کمشنر / نوٹری پبلک<br>
+    (مہر و دستخط)
+  </div>
+</div>
+
+{% endblock %}

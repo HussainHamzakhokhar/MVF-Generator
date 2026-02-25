@@ -1,0 +1,320 @@
+{
+  "slug": "partnership_deed",
+  "name_en": "Partnership Deed",
+  "name_ur": "شراکت نامہ",
+  "description_en": "A legal agreement between two or more partners establishing a business partnership in Pakistan.",
+  "description_ur": "پاکستان میں کاروباری شراکت قائم کرنے کے لیے دو یا زیادہ شراکت داروں کے درمیان قانونی معاہدہ۔",
+  "category": "business",
+  "stamp_value_pkr": 100,
+  "steps": [
+    {
+      "step": 1,
+      "title_en": "Firm Details",
+      "title_ur": "فرم کی تفصیلات",
+      "fields": [
+        {
+          "key": "firm_name",
+          "label_en": "Firm / Business Name",
+          "label_ur": "فرم / کاروبار کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter firm or business name",
+          "placeholder_ur": "فرم یا کاروبار کا نام درج کریں"
+        },
+        {
+          "key": "business_nature",
+          "label_en": "Nature of Business",
+          "label_ur": "کاروبار کی نوعیت",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "e.g. Trading, Manufacturing, Services",
+          "placeholder_ur": "مثلاً تجارت، مصنوعات، خدمات"
+        },
+        {
+          "key": "firm_address",
+          "label_en": "Business Address",
+          "label_ur": "کاروباری پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete business address",
+          "placeholder_ur": "مکمل کاروباری پتہ درج کریں"
+        },
+        {
+          "key": "registration_city",
+          "label_en": "City of Registration",
+          "label_ur": "رجسٹریشن کا شہر",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter city of registration",
+          "placeholder_ur": "رجسٹریشن کا شہر درج کریں"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "title_en": "Partner 1 Details",
+      "title_ur": "پہلے شراکت دار کی تفصیلات",
+      "fields": [
+        {
+          "key": "partner_1_name",
+          "label_en": "Partner 1 Name",
+          "label_ur": "پہلے شراکت دار کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter partner's full name",
+          "placeholder_ur": "شراکت دار کا پورا نام درج کریں"
+        },
+        {
+          "key": "partner_1_father_name",
+          "label_en": "Father's / Husband's Name",
+          "label_ur": "والد / شوہر کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter father's or husband's name",
+          "placeholder_ur": "والد یا شوہر کا نام درج کریں"
+        },
+        {
+          "key": "partner_1_cnic",
+          "label_en": "CNIC Number",
+          "label_ur": "شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "partner_1_address",
+          "label_en": "Permanent Address",
+          "label_ur": "مستقل پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete permanent address",
+          "placeholder_ur": "مکمل مستقل پتہ درج کریں"
+        },
+        {
+          "key": "partner_1_capital",
+          "label_en": "Capital Contribution (PKR)",
+          "label_ur": "سرمایہ کاری کی رقم (روپے)",
+          "type": "currency",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Enter capital contribution amount",
+          "placeholder_ur": "سرمایہ کاری کی رقم درج کریں"
+        },
+        {
+          "key": "partner_1_profit_share",
+          "label_en": "Profit Share (%)",
+          "label_ur": "منافع کا حصہ (فیصد)",
+          "type": "number",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "e.g. 50, 60, 40",
+          "placeholder_ur": "مثلاً 50، 60، 40"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "title_en": "Partner 2 Details",
+      "title_ur": "دوسرے شراکت دار کی تفصیلات",
+      "fields": [
+        {
+          "key": "partner_2_name",
+          "label_en": "Partner 2 Name",
+          "label_ur": "دوسرے شراکت دار کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter partner's full name",
+          "placeholder_ur": "شراکت دار کا پورا نام درج کریں"
+        },
+        {
+          "key": "partner_2_father_name",
+          "label_en": "Father's / Husband's Name",
+          "label_ur": "والد / شوہر کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter father's or husband's name",
+          "placeholder_ur": "والد یا شوہر کا نام درج کریں"
+        },
+        {
+          "key": "partner_2_cnic",
+          "label_en": "CNIC Number",
+          "label_ur": "شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "partner_2_address",
+          "label_en": "Permanent Address",
+          "label_ur": "مستقل پتہ",
+          "type": "textarea",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter complete permanent address",
+          "placeholder_ur": "مکمل مستقل پتہ درج کریں"
+        },
+        {
+          "key": "partner_2_capital",
+          "label_en": "Capital Contribution (PKR)",
+          "label_ur": "سرمایہ کاری کی رقم (روپے)",
+          "type": "currency",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Enter capital contribution amount",
+          "placeholder_ur": "سرمایہ کاری کی رقم درج کریں"
+        },
+        {
+          "key": "partner_2_profit_share",
+          "label_en": "Profit Share (%)",
+          "label_ur": "منافع کا حصہ (فیصد)",
+          "type": "number",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "e.g. 50, 40, 60",
+          "placeholder_ur": "مثلاً 50، 40، 60"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "title_en": "Partnership Terms",
+      "title_ur": "شراکت کی شرائط",
+      "fields": [
+        {
+          "key": "commencement_date",
+          "label_en": "Commencement Date",
+          "label_ur": "تاریخ آغاز",
+          "type": "date",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "placeholder_en": "Select commencement date",
+          "placeholder_ur": "تاریخ آغاز منتخب کریں"
+        },
+        {
+          "key": "duration",
+          "label_en": "Duration of Partnership",
+          "label_ur": "شراکت کی مدت",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "e.g. 5 years, Indefinite",
+          "placeholder_ur": "مثلاً 5 سال، غیر معینہ مدت"
+        },
+        {
+          "key": "bank_name",
+          "label_en": "Bank Name for Partnership Account",
+          "label_ur": "شراکتی اکاؤنٹ کے لیے بینک کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter bank name",
+          "placeholder_ur": "بینک کا نام درج کریں"
+        },
+        {
+          "key": "dispute_resolution",
+          "label_en": "Dispute Resolution Method",
+          "label_ur": "تنازعات کے حل کا طریقہ",
+          "type": "select",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "options": [
+            { "value": "arbitration", "label_en": "Arbitration", "label_ur": "ثالثی" },
+            { "value": "mediation", "label_en": "Mediation", "label_ur": "مصالحت" },
+            { "value": "court", "label_en": "Court of Law", "label_ur": "عدالت" },
+            { "value": "mutual", "label_en": "Mutual Agreement", "label_ur": "باہمی رضامندی" }
+          ],
+          "placeholder_en": "Select dispute resolution method",
+          "placeholder_ur": "تنازعات کے حل کا طریقہ منتخب کریں"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "title_en": "Witnesses",
+      "title_ur": "گواہان",
+      "fields": [
+        {
+          "key": "witness_1_name",
+          "label_en": "First Witness Name",
+          "label_ur": "پہلے گواہ کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter first witness's full name",
+          "placeholder_ur": "پہلے گواہ کا پورا نام درج کریں"
+        },
+        {
+          "key": "witness_1_cnic",
+          "label_en": "First Witness CNIC",
+          "label_ur": "پہلے گواہ کا شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        },
+        {
+          "key": "witness_2_name",
+          "label_en": "Second Witness Name",
+          "label_ur": "دوسرے گواہ کا نام",
+          "type": "text",
+          "required": true,
+          "bilingual": true,
+          "voice_enabled": true,
+          "placeholder_en": "Enter second witness's full name",
+          "placeholder_ur": "دوسرے گواہ کا پورا نام درج کریں"
+        },
+        {
+          "key": "witness_2_cnic",
+          "label_en": "Second Witness CNIC",
+          "label_ur": "دوسرے گواہ کا شناختی کارڈ نمبر",
+          "type": "cnic",
+          "required": true,
+          "bilingual": false,
+          "voice_enabled": false,
+          "pattern": "^\\d{5}-\\d{7}-\\d{1}$",
+          "placeholder_en": "XXXXX-XXXXXXX-X",
+          "placeholder_ur": "XXXXX-XXXXXXX-X"
+        }
+      ]
+    }
+  ]
+}

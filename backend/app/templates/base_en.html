@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12pt; line-height: 1.8; margin: 2cm; color: #000; }
+    h1 { font-size: 20pt; text-align: center; margin-bottom: 15pt; }
+    h2 { font-size: 14pt; margin-top: 12pt; border-bottom: 1px solid #ccc; padding-bottom: 4pt; }
+    .stamp-header { border: 2px solid #000; padding: 15px; text-align: center; margin-bottom: 30px; }
+    .stamp-header h1 { margin: 0; }
+    .stamp-header p { margin: 5px 0 0; font-size: 10pt; }
+    .field-value { font-weight: bold; text-decoration: underline; }
+    .signature-block { margin-top: 60px; display: flex; justify-content: space-between; }
+    .signature-line { border-top: 1px solid #000; width: 200px; text-align: center; padding-top: 5px; margin-top: 40px; }
+    .witnesses { margin-top: 40px; }
+    .clause-list li { margin-bottom: 8px; }
+    @page { size: A4; margin: 2cm; }
+  </style>
+</head>
+<body>
+  {% block content %}{% endblock %}
+</body>
+</html>

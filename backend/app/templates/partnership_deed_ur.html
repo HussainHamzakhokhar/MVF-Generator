@@ -1,0 +1,125 @@
+{% extends "base_ur.html" %}
+{% block content %}
+
+<div class="stamp-header">
+  <h1>شراکت نامہ</h1>
+  <p>سٹیمپ پیپر مالیت بابت روپے <span class="field-value">{{ stamp_value_pkr | default('_______________') }}</span>/- (پاکستانی روپے)</p>
+  <p>بتاریخ: <span class="field-value">{{ commencement_date | default('_______________') }}</span></p>
+</div>
+
+<p>یہ شراکت نامہ بتاریخ <span class="field-value">{{ commencement_date | default('_______________') }}</span> بمقام <span class="field-value">{{ registration_city | default('_______________') }}</span> درج ذیل فریقین کے مابین تحریر و تنفیذ کیا گیا:</p>
+
+<h2>فریق اول — شریک اول</h2>
+<p>
+  نام: <span class="field-value">{{ partner1_name_urdu | default('_______________') }}</span><br>
+  ولدیت/شوہر: <span class="field-value">{{ partner1_father_name_urdu | default('_______________') }}</span><br>
+  شناختی کارڈ نمبر: <span class="field-value">{{ partner1_cnic | default('_______________') }}</span><br>
+  پتہ: <span class="field-value">{{ partner1_address_urdu | default('_______________') }}</span><br>
+  سرمایہ: <span class="field-value">{{ partner1_capital | default('_______________') }}</span>/- روپے<br>
+  نفع/نقصان میں حصہ: <span class="field-value">{{ partner1_share | default('_______________') }}</span>%<br>
+  (جسے آئندہ "شریک اول" کہا جائے گا۔)
+</p>
+
+<h2>فریق دوم — شریک دوم</h2>
+<p>
+  نام: <span class="field-value">{{ partner2_name_urdu | default('_______________') }}</span><br>
+  ولدیت/شوہر: <span class="field-value">{{ partner2_father_name_urdu | default('_______________') }}</span><br>
+  شناختی کارڈ نمبر: <span class="field-value">{{ partner2_cnic | default('_______________') }}</span><br>
+  پتہ: <span class="field-value">{{ partner2_address_urdu | default('_______________') }}</span><br>
+  سرمایہ: <span class="field-value">{{ partner2_capital | default('_______________') }}</span>/- روپے<br>
+  نفع/نقصان میں حصہ: <span class="field-value">{{ partner2_share | default('_______________') }}</span>%<br>
+  (جسے آئندہ "شریک دوم" کہا جائے گا۔)
+</p>
+
+<h2>فرم کی تفصیلات</h2>
+<p>
+  فرم کا نام: <span class="field-value">{{ firm_name | default('_______________') }}</span><br>
+  کاروبار کی نوعیت: <span class="field-value">{{ business_nature_urdu | default('_______________') }}</span><br>
+  رجسٹرڈ پتہ: <span class="field-value">{{ firm_address_urdu | default('_______________') }}</span><br>
+  شہر رجسٹریشن: <span class="field-value">{{ registration_city | default('_______________') }}</span>
+</p>
+
+<h2>چونکہ</h2>
+<ol class="clause-list">
+  <li>فریقین نے باہمی رضامندی سے <span class="field-value">{{ firm_name | default('_______________') }}</span> کے نام اور انداز سے شراکت میں کاروبار کرنے کا فیصلہ کیا ہے۔</li>
+  <li>فریقین مذکورہ شراکت کے حوالے سے شرائط و ضوابط اس شراکت نامے میں تحریر کرنا چاہتے ہیں۔</li>
+  <li>دونوں فریقین اس شراکت کے انتظام میں داخل ہونے کی قانونی اہلیت اور اختیار رکھتے ہیں۔</li>
+</ol>
+
+<h2>شرائط و ضوابط</h2>
+<ol class="clause-list">
+  <li><strong>آغاز:</strong> شراکت بتاریخ <span class="field-value">{{ commencement_date | default('_______________') }}</span> سے شروع ہوگی اور <span class="field-value">{{ partnership_duration | default('_______________') }}</span> کی مدت تک جاری رہے گی، جب تک کہ باہمی رضامندی سے یا اس شراکت نامے کی دفعات کے مطابق پہلے ختم نہ ہو جائے۔</li>
+
+  <li><strong>کاروبار:</strong> شراکت کا کاروبار <span class="field-value">{{ business_nature_urdu | default('_______________') }}</span> ہوگا اور ایسی دیگر متعلقہ سرگرمیاں جو وقتاً فوقتاً شرکاء کی باہمی رضامندی سے طے ہوں۔</li>
+
+  <li><strong>کاروبار کا مقام:</strong> شراکت کا بنیادی کاروباری مقام <span class="field-value">{{ firm_address_urdu | default('_______________') }}</span> ہوگا۔ اضافی شاخیں یا دفاتر ایسے مقامات پر کھولے جا سکتے ہیں جو باہمی رضامندی سے طے ہوں۔</li>
+
+  <li><strong>سرمایہ:</strong> شراکتی فرم کا ابتدائی سرمایہ شرکاء مندرجہ بالا تناسب میں فراہم کریں گے۔ سرمایے پر کوئی سود ادا نہیں ہوگا جب تک کہ تحریری طور پر طے نہ ہو۔</li>
+
+  <li><strong>نفع اور نقصان کی تقسیم:</strong> شراکت کا خالص نفع اور نقصان شرکاء میں مندرجہ بالا تناسب سے تقسیم ہوگا۔ حسابات سالانہ یا ایسے وقفوں میں طے کیے جائیں گے جو باہمی رضامندی سے مقرر ہوں۔</li>
+
+  <li><strong>بینکاری:</strong> شراکتی فرم <span class="field-value">{{ bank_name | default('_______________') }}</span> میں بینک اکاؤنٹ رکھے گی۔ اکاؤنٹ مشترکہ/الگ الگ طور پر شرکاء چلائیں گے جیسا کہ باہمی طور پر طے ہو۔</li>
+
+  <li><strong>انتظام:</strong> تمام شرکاء کو شراکتی کاروبار کے انتظام اور انعقاد میں مساوی حقوق حاصل ہوں گے۔ کوئی بھی شریک دوسرے شریک/شرکاء کی رضامندی کے بغیر کوئی غیر معمولی کاروباری لین دین نہیں کرے گا۔</li>
+
+  <li><strong>نکاسی:</strong> ہر شریک ذاتی اخراجات کے لیے فرم سے اتنی رقم نکال سکتا ہے جتنی باہمی طور پر طے ہو۔ طے شدہ حد سے زیادہ نکاسی پر رائج بینک شرح سے سود لاگو ہوگا۔</li>
+
+  <li><strong>حسابات کی کتب:</strong> بنیادی کاروباری مقام پر مناسب حسابات کی کتابیں رکھی جائیں گی۔ ہر شریک کو حسابات کی کتابوں تک آزادانہ رسائی حاصل ہوگی اور وہ کسی بھی وقت ان کا معائنہ، جائزہ اور نقل لے سکتا ہے۔</li>
+
+  <li><strong>فرائض اور ذمہ داریاں:</strong> ہر شریک شراکتی کاروبار کے لیے اپنا مکمل وقت اور توجہ صرف کرے گا اور نیک نیتی سے اور فرم کے بہترین مفاد میں کام کرے گا۔ کوئی بھی شریک دوسرے شریک/شرکاء کی تحریری رضامندی کے بغیر کوئی اور کاروبار نہیں کرے گا یا کسی مسابقتی سرگرمی میں حصہ نہیں لے گا۔</li>
+
+  <li><strong>نئے شریک کا شامل ہونا:</strong> تمام موجودہ شرکاء کی متفقہ تحریری رضامندی کے بغیر فرم میں کوئی نیا شریک شامل نہیں کیا جائے گا۔</li>
+
+  <li><strong>سبکدوشی/دستبرداری:</strong> فرم سے سبکدوش ہونے کا خواہشمند شریک دوسرے شریک/شرکاء کو کم از کم تین (۳) ماہ پیشگی تحریری نوٹس دے گا۔ سبکدوش ہونے والا شریک تمام حسابات کے تصفیے کے بعد اپنے سرمایے اور جمع شدہ نفع کا حصہ وصول کرنے کا حقدار ہوگا۔</li>
+
+  <li><strong>کسی شریک کی وفات:</strong> کسی شریک کی وفات کی صورت میں زندہ شریک/شرکاء کو شراکتی کاروبار جاری رکھنے کا اختیار حاصل ہوگا۔ مرحوم شریک کے قانونی ورثاء مرحوم شریک کے سرمایے اور نفع کا حصہ وصول کرنے کے حقدار ہوں گے۔</li>
+
+  <li><strong>تحلیل:</strong> شراکت تمام شرکاء کی باہمی رضامندی سے، عدالتی حکم سے، یا شراکت ایکٹ ۱۹۳۲ کی دفعات کے مطابق تحلیل ہو سکتی ہے۔</li>
+
+  <li><strong>تصفیہ تنازعات:</strong> شرکاء کے مابین پیدا ہونے والا کوئی بھی تنازعہ پہلے باہمی مشاورت سے خوش اسلوبی سے حل کیا جائے گا۔ بصورت دیگر تنازعہ <span class="field-value">{{ dispute_resolution | default('ثالثی ایکٹ ۱۹۴۰ کے تحت ثالثی') }}</span> کے لیے بھیجا جائے گا۔</li>
+
+  <li><strong>حاکم قانون:</strong> یہ شراکت نامہ شراکت ایکٹ ۱۹۳۲ اور پاکستان کے دیگر قابل اطلاق قوانین کے تحت ہوگا۔</li>
+
+  <li><strong>رجسٹریشن:</strong> شرکاء شراکتی فرم کو رجسٹرار آف فرمز <span class="field-value">{{ registration_city | default('_______________') }}</span> میں شراکت ایکٹ ۱۹۳۲ کے تحت رجسٹر کرانے پر رضامند ہیں۔</li>
+</ol>
+
+<p><strong>بایں ہذا شہادت</strong>، فریقین نے زیر دستخط گواہان کی موجودگی میں مندرجہ بالا تاریخ کو اس شراکت نامے پر اپنے دستخط ثبت کیے ہیں۔</p>
+
+<div class="signature-block">
+  <div>
+    <div class="signature-line">
+      شریک اول<br>
+      <span class="field-value">{{ partner1_name_urdu | default('_______________') }}</span><br>
+      شناختی کارڈ: <span class="field-value">{{ partner1_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+  <div>
+    <div class="signature-line">
+      شریک دوم<br>
+      <span class="field-value">{{ partner2_name_urdu | default('_______________') }}</span><br>
+      شناختی کارڈ: <span class="field-value">{{ partner2_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+</div>
+
+<div class="witnesses">
+  <h2>گواہان</h2>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>گواہ نمبر ۱:</strong><br>
+        نام: <span class="field-value">{{ witness1_name_urdu | default('_______________') }}</span><br>
+        شناختی کارڈ: <span class="field-value">{{ witness1_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">دستخط</div>
+      </td>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>گواہ نمبر ۲:</strong><br>
+        نام: <span class="field-value">{{ witness2_name_urdu | default('_______________') }}</span><br>
+        شناختی کارڈ: <span class="field-value">{{ witness2_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">دستخط</div>
+      </td>
+    </tr>
+  </table>
+</div>
+
+{% endblock %}

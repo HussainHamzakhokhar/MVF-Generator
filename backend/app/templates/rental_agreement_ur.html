@@ -1,0 +1,106 @@
+{% extends "base_ur.html" %}
+{% block content %}
+
+<div class="stamp-header">
+  <h1>کرایہ نامہ</h1>
+  <p>سٹیمپ پیپر مالیت بابت روپے <span class="field-value">{{ stamp_value_pkr | default('_______________') }}</span>/- (پاکستانی روپے)</p>
+  <p>بتاریخ: <span class="field-value">{{ lease_start_date | default('_______________') }}</span></p>
+</div>
+
+<p>یہ کرایہ نامہ بتاریخ <span class="field-value">{{ lease_start_date | default('_______________') }}</span> کو درج ذیل فریقین کے مابین تحریر کیا گیا:</p>
+
+<h2>فریق اول (مالک مکان)</h2>
+<p>
+  نام: <span class="field-value">{{ landlord_name_urdu | default('_______________') }}</span><br>
+  ولدیت/شوہر: <span class="field-value">{{ landlord_father_name_urdu | default('_______________') }}</span><br>
+  شناختی کارڈ نمبر: <span class="field-value">{{ landlord_cnic | default('_______________') }}</span><br>
+  پتہ: <span class="field-value">{{ landlord_address_urdu | default('_______________') }}</span><br>
+  (جسے آئندہ اس معاہدے میں "مالک مکان" کہا جائے گا، جس اصطلاح میں جہاں سیاق و سباق اجازت دے، اس کے ورثاء، جانشین، قانونی نمائندگان اور نامزد شامل ہوں گے۔)
+</p>
+
+<h2>فریق دوم (کرایہ دار)</h2>
+<p>
+  نام: <span class="field-value">{{ tenant_name_urdu | default('_______________') }}</span><br>
+  ولدیت/شوہر: <span class="field-value">{{ tenant_father_name_urdu | default('_______________') }}</span><br>
+  شناختی کارڈ نمبر: <span class="field-value">{{ tenant_cnic | default('_______________') }}</span><br>
+  پتہ: <span class="field-value">{{ tenant_address_urdu | default('_______________') }}</span><br>
+  (جسے آئندہ اس معاہدے میں "کرایہ دار" کہا جائے گا، جس اصطلاح میں جہاں سیاق و سباق اجازت دے، اس کے ورثاء، جانشین، قانونی نمائندگان اور نامزد شامل ہوں گے۔)
+</p>
+
+<h2>تفصیلات جائیداد</h2>
+<p>
+  مالک مکان نے مندرجہ ذیل جائیداد کرایہ دار کو کرایے پر دی ہے اور کرایہ دار نے اسے کرایے پر لیا ہے:<br>
+  پتہ جائیداد: <span class="field-value">{{ property_address_urdu | default('_______________') }}</span><br>
+  قسم جائیداد: <span class="field-value">{{ property_type | default('_______________') }}</span><br>
+  (جسے آئندہ "احاطہ" کہا جائے گا۔)
+</p>
+
+<h2>شرائط و ضوابط</h2>
+<ol class="clause-list">
+  <li><strong>کرایہ:</strong> مذکورہ احاطے کا ماہانہ کرایہ <span class="field-value">{{ monthly_rent | default('_______________') }}</span>/- روپے (پاکستانی روپے) مقرر ہے جو ہر ماہ کی <span class="field-value">{{ payment_due_day | default('_______________') }}</span> تاریخ کو یا اس سے پہلے ادا کیا جائے گا۔</li>
+
+  <li><strong>ضمانتی رقم:</strong> کرایہ دار نے <span class="field-value">{{ security_deposit | default('_______________') }}</span>/- روپے (پاکستانی روپے) بطور ضمانتی رقم مالک مکان کے پاس جمع کرائی ہے۔ یہ رقم احاطہ خالی کرنے پر کرایہ دار کو واپس کی جائے گی، بشرطیکہ کسی نقصان، واجب الادا کرایہ یا بقایا بلوں کی رقم کاٹ لی جائے۔</li>
+
+  <li><strong>مدت کرایہ:</strong> یہ معاہدہ <span class="field-value">{{ lease_duration_months | default('_______________') }}</span> ماہ کی مدت کے لیے بتاریخ <span class="field-value">{{ lease_start_date | default('_______________') }}</span> سے نافذ العمل ہوگا۔ مدت ختم ہونے پر دونوں فریقین کی باہمی تحریری رضامندی سے معاہدہ تجدید کیا جا سکتا ہے۔</li>
+
+  <li><strong>استعمال کا مقصد:</strong> کرایہ دار احاطے کو صرف رہائشی/تجارتی مقاصد کے لیے استعمال کرے گا جیسا کہ طے شدہ ہے اور احاطے کو کسی غیر قانونی یا غیر اخلاقی مقصد کے لیے استعمال نہیں کرے گا۔</li>
+
+  <li><strong>مرمت اور دیکھ بھال:</strong> احاطے کی معمولی مرمت اور روزمرہ دیکھ بھال کرایہ دار کی ذمہ داری ہوگی۔ بڑی ساختیاتی مرمت مالک مکان برداشت کرے گا۔</li>
+
+  <li><strong>بجلی پانی کے بل:</strong> کرایے کی مدت کے دوران بجلی، گیس، پانی اور ٹیلی فون کے تمام بل کرایہ دار ادا کرے گا۔</li>
+
+  <li><strong>ذیلی کرایہ:</strong> کرایہ دار مالک مکان کی پیشگی تحریری اجازت کے بغیر احاطے کا کوئی بھی حصہ یا مکمل احاطہ کسی تیسرے فریق کو ذیلی کرایے پر نہیں دے گا، منتقل نہیں کرے گا۔</li>
+
+  <li><strong>تبدیلیاں:</strong> کرایہ دار مالک مکان کی پیشگی تحریری اجازت کے بغیر احاطے میں کوئی ساختیاتی تبدیلی یا اضافہ نہیں کرے گا۔</li>
+
+  <li><strong>احاطہ خالی کرنے کی اطلاع:</strong> کوئی بھی فریق جو اس معاہدے کو ختم کرنا چاہے، دوسرے فریق کو کم از کم ایک (۱) ماہ پیشگی تحریری اطلاع دے گا۔</li>
+
+  <li><strong>کرایہ کی عدم ادائیگی:</strong> مسلسل دو ماہ کرایہ ادا نہ کرنے کی صورت میں مالک مکان کو یہ حق حاصل ہوگا کہ وہ اس معاہدے کو ختم کرے اور احاطے کا قبضہ واپس لے۔</li>
+
+  <li><strong>احاطے کی حالت:</strong> کرایہ دار احاطے کو اچھی اور رہائش کے قابل حالت میں رکھے گا اور احاطہ اسی حالت میں واپس کرے گا جیسا کہ قبضے کے وقت تھا، معمول کی ٹوٹ پھوٹ مستثنیٰ ہے۔</li>
+
+  <li><strong>تصفیہ تنازعات:</strong> اس معاہدے سے پیدا ہونے والا کوئی بھی تنازعہ فریقین کے مابین خوش اسلوبی سے حل کیا جائے گا۔ بصورت دیگر معاملہ مجاز عدالت میں پیش کیا جائے گا۔</li>
+
+  <li><strong>حاکم قانون:</strong> یہ معاہدہ پاکستان کے قوانین بشمول متعلقہ صوبائی کرایہ داری قوانین و ضوابط کے تحت ہوگا۔</li>
+</ol>
+
+<p>دونوں فریقین نے مندرجہ بالا شرائط و ضوابط کو پڑھ لیا، سمجھ لیا اور ان پر رضامندی ظاہر کی ہے۔ یہ معاہدہ نیک نیتی سے تحریر کیا گیا ہے اور زیر دستخط گواہان کی موجودگی میں دستخط کیا گیا ہے۔</p>
+
+<div class="signature-block">
+  <div>
+    <div class="signature-line">
+      مالک مکان<br>
+      <span class="field-value">{{ landlord_name_urdu | default('_______________') }}</span><br>
+      شناختی کارڈ: <span class="field-value">{{ landlord_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+  <div>
+    <div class="signature-line">
+      کرایہ دار<br>
+      <span class="field-value">{{ tenant_name_urdu | default('_______________') }}</span><br>
+      شناختی کارڈ: <span class="field-value">{{ tenant_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+</div>
+
+<div class="witnesses">
+  <h2>گواہان</h2>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>گواہ نمبر ۱:</strong><br>
+        نام: <span class="field-value">{{ witness1_name_urdu | default('_______________') }}</span><br>
+        شناختی کارڈ: <span class="field-value">{{ witness1_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">دستخط</div>
+      </td>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>گواہ نمبر ۲:</strong><br>
+        نام: <span class="field-value">{{ witness2_name_urdu | default('_______________') }}</span><br>
+        شناختی کارڈ: <span class="field-value">{{ witness2_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">دستخط</div>
+      </td>
+    </tr>
+  </table>
+</div>
+
+{% endblock %}

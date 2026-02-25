@@ -1,0 +1,125 @@
+{% extends "base_en.html" %}
+{% block content %}
+
+<div class="stamp-header">
+  <h1>PARTNERSHIP DEED</h1>
+  <p>On Stamp Paper of Value Rs. <span class="field-value">{{ stamp_value_pkr | default('_______________') }}</span> /- (Pakistani Rupees)</p>
+  <p>Executed on this date: <span class="field-value">{{ commencement_date | default('_______________') }}</span></p>
+</div>
+
+<p>This Partnership Deed ("Deed") is made and entered into on <span class="field-value">{{ commencement_date | default('_______________') }}</span>, at <span class="field-value">{{ registration_city | default('_______________') }}</span>, between the following parties:</p>
+
+<h2>FIRST PARTNER</h2>
+<p>
+  Name: <span class="field-value">{{ partner1_name | default('_______________') }}</span><br>
+  Father's/Husband's Name: <span class="field-value">{{ partner1_father_name | default('_______________') }}</span><br>
+  CNIC No.: <span class="field-value">{{ partner1_cnic | default('_______________') }}</span><br>
+  Address: <span class="field-value">{{ partner1_address | default('_______________') }}</span><br>
+  Capital Contribution: Rs. <span class="field-value">{{ partner1_capital | default('_______________') }}</span>/-<br>
+  Profit/Loss Sharing Ratio: <span class="field-value">{{ partner1_share | default('_______________') }}</span>%<br>
+  (Hereinafter referred to as the "First Partner".)
+</p>
+
+<h2>SECOND PARTNER</h2>
+<p>
+  Name: <span class="field-value">{{ partner2_name | default('_______________') }}</span><br>
+  Father's/Husband's Name: <span class="field-value">{{ partner2_father_name | default('_______________') }}</span><br>
+  CNIC No.: <span class="field-value">{{ partner2_cnic | default('_______________') }}</span><br>
+  Address: <span class="field-value">{{ partner2_address | default('_______________') }}</span><br>
+  Capital Contribution: Rs. <span class="field-value">{{ partner2_capital | default('_______________') }}</span>/-<br>
+  Profit/Loss Sharing Ratio: <span class="field-value">{{ partner2_share | default('_______________') }}</span>%<br>
+  (Hereinafter referred to as the "Second Partner".)
+</p>
+
+<h2>FIRM DETAILS</h2>
+<p>
+  Firm Name: <span class="field-value">{{ firm_name | default('_______________') }}</span><br>
+  Nature of Business: <span class="field-value">{{ business_nature | default('_______________') }}</span><br>
+  Registered Address: <span class="field-value">{{ firm_address | default('_______________') }}</span><br>
+  City of Registration: <span class="field-value">{{ registration_city | default('_______________') }}</span>
+</p>
+
+<h2>WHEREAS</h2>
+<ol class="clause-list">
+  <li>The parties hereto have mutually agreed to carry on business in partnership under the firm name and style of <span class="field-value">{{ firm_name | default('_______________') }}</span>.</li>
+  <li>The parties desire to set forth the terms and conditions governing the said partnership in this Deed.</li>
+  <li>Both parties have the legal capacity and authority to enter into this partnership arrangement.</li>
+</ol>
+
+<h2>TERMS AND CONDITIONS</h2>
+<ol class="clause-list">
+  <li><strong>Commencement:</strong> The partnership shall commence on <span class="field-value">{{ commencement_date | default('_______________') }}</span> and shall continue for a period of <span class="field-value">{{ partnership_duration | default('_______________') }}</span>, unless terminated earlier by mutual consent or as provided herein.</li>
+
+  <li><strong>Business:</strong> The business of the partnership shall be <span class="field-value">{{ business_nature | default('_______________') }}</span> and such other related activities as may be mutually agreed upon by the partners from time to time.</li>
+
+  <li><strong>Place of Business:</strong> The principal place of business of the partnership shall be at <span class="field-value">{{ firm_address | default('_______________') }}</span>. Additional branches or offices may be opened at such places as may be mutually agreed upon.</li>
+
+  <li><strong>Capital:</strong> The initial capital of the partnership firm shall be contributed by the partners in the proportions mentioned above. No interest shall be payable on the capital contributions unless otherwise agreed upon in writing.</li>
+
+  <li><strong>Profit and Loss Sharing:</strong> The net profits and losses of the partnership shall be shared between the partners in the ratios specified above. The accounts shall be settled annually or at such intervals as may be mutually agreed upon.</li>
+
+  <li><strong>Banking:</strong> The partnership firm shall maintain a bank account with <span class="field-value">{{ bank_name | default('_______________') }}</span>. The account shall be operated jointly/severally by the partners as mutually agreed upon.</li>
+
+  <li><strong>Management:</strong> All partners shall have equal rights in the management and conduct of the partnership business. No partner shall, without the consent of the other partner(s), undertake any extraordinary business transaction.</li>
+
+  <li><strong>Drawings:</strong> Each partner may draw from the firm such sum as may be mutually agreed upon for personal expenses. Excessive drawings beyond the agreed limit shall attract interest at the prevailing bank rate.</li>
+
+  <li><strong>Books of Account:</strong> Proper books of account shall be maintained at the principal place of business. Every partner shall have free access to the books of account and may inspect, examine, and copy the same at any time.</li>
+
+  <li><strong>Duties and Obligations:</strong> Each partner shall devote his/her full time and attention to the partnership business and shall act in good faith and in the best interest of the firm. No partner shall carry on any other business or engage in any competing activity without the written consent of the other partner(s).</li>
+
+  <li><strong>Admission of New Partner:</strong> No new partner shall be admitted into the firm without the unanimous written consent of all existing partners.</li>
+
+  <li><strong>Retirement/Withdrawal:</strong> A partner wishing to retire from the firm shall give at least three (3) months' prior written notice to the other partner(s). The retiring partner shall be entitled to receive his/her share of the capital and accumulated profits after settlement of all accounts.</li>
+
+  <li><strong>Death of Partner:</strong> In the event of the death of any partner, the surviving partner(s) shall have the option to continue the partnership business. The legal heirs of the deceased partner shall be entitled to receive the deceased partner's share of capital and profits.</li>
+
+  <li><strong>Dissolution:</strong> The partnership may be dissolved by mutual consent of all partners, by court order, or in accordance with the provisions of the Partnership Act, 1932.</li>
+
+  <li><strong>Dispute Resolution:</strong> Any dispute arising between the partners shall first be resolved amicably through mutual consultation. Failing which, the dispute shall be referred to <span class="field-value">{{ dispute_resolution | default('arbitration under the Arbitration Act, 1940') }}</span>.</li>
+
+  <li><strong>Governing Law:</strong> This Partnership Deed shall be governed by the Partnership Act, 1932, and other applicable laws of Pakistan.</li>
+
+  <li><strong>Registration:</strong> The partners agree to register the partnership firm with the Registrar of Firms at <span class="field-value">{{ registration_city | default('_______________') }}</span> as required under the Partnership Act, 1932.</li>
+</ol>
+
+<p><strong>IN WITNESS WHEREOF</strong>, the parties hereto have set their respective hands and signatures on this Partnership Deed on the day, month, and year first above written, in the presence of the undersigned witnesses.</p>
+
+<div class="signature-block">
+  <div>
+    <div class="signature-line">
+      First Partner<br>
+      <span class="field-value">{{ partner1_name | default('_______________') }}</span><br>
+      CNIC: <span class="field-value">{{ partner1_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+  <div>
+    <div class="signature-line">
+      Second Partner<br>
+      <span class="field-value">{{ partner2_name | default('_______________') }}</span><br>
+      CNIC: <span class="field-value">{{ partner2_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+</div>
+
+<div class="witnesses">
+  <h2>WITNESSES</h2>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>Witness 1:</strong><br>
+        Name: <span class="field-value">{{ witness1_name | default('_______________') }}</span><br>
+        CNIC: <span class="field-value">{{ witness1_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">Signature</div>
+      </td>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>Witness 2:</strong><br>
+        Name: <span class="field-value">{{ witness2_name | default('_______________') }}</span><br>
+        CNIC: <span class="field-value">{{ witness2_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">Signature</div>
+      </td>
+    </tr>
+  </table>
+</div>
+
+{% endblock %}

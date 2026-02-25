@@ -1,0 +1,123 @@
+{% extends "base_en.html" %}
+{% block content %}
+
+<div class="stamp-header">
+  <h1>GENERAL POWER OF ATTORNEY</h1>
+  <p>On Stamp Paper of Value Rs. <span class="field-value">{{ stamp_value_pkr | default('_______________') }}</span> /- (Pakistani Rupees)</p>
+  <p>Executed on this date: <span class="field-value">{{ effective_date | default('_______________') }}</span></p>
+</div>
+
+<h2>PRINCIPAL (Executant)</h2>
+<p>
+  Name: <span class="field-value">{{ principal_name | default('_______________') }}</span><br>
+  Father's/Husband's Name: <span class="field-value">{{ principal_father_name | default('_______________') }}</span><br>
+  CNIC No.: <span class="field-value">{{ principal_cnic | default('_______________') }}</span><br>
+  Address: <span class="field-value">{{ principal_address | default('_______________') }}</span><br>
+  (Hereinafter referred to as the "Principal" or "Executant", which expression shall, where the context so permits, include his/her heirs, successors, legal representatives, and assigns.)
+</p>
+
+<h2>ATTORNEY (Agent)</h2>
+<p>
+  Name: <span class="field-value">{{ attorney_name | default('_______________') }}</span><br>
+  Father's/Husband's Name: <span class="field-value">{{ attorney_father_name | default('_______________') }}</span><br>
+  CNIC No.: <span class="field-value">{{ attorney_cnic | default('_______________') }}</span><br>
+  Address: <span class="field-value">{{ attorney_address | default('_______________') }}</span><br>
+  (Hereinafter referred to as the "Attorney" or "Agent", which expression shall, where the context so permits, include his/her heirs, successors, legal representatives, and assigns.)
+</p>
+
+<h2>PREAMBLE</h2>
+<p>KNOW ALL MEN BY THESE PRESENTS that I, the above-named Principal, do hereby appoint, constitute, and authorize the above-named Attorney as my true and lawful Attorney-in-Fact to act on my behalf and in my name, with full power and authority to do and perform all or any of the following acts, deeds, and things:</p>
+
+<h2>POWERS GRANTED</h2>
+<ol class="clause-list">
+  {% if powers_granted %}
+    {% for power in powers_granted %}
+      <li>{{ power }}</li>
+    {% endfor %}
+  {% else %}
+    <li>To manage, administer, and look after all my movable and immovable properties situated within <span class="field-value">{{ geographic_scope | default('_______________') }}</span>.</li>
+    <li>To execute, sign, and deliver all documents, agreements, deeds, contracts, and instruments as may be necessary or expedient on my behalf.</li>
+    <li>To appear before any court of law, tribunal, authority, or government department and to file, prosecute, defend, compromise, or withdraw any suit, case, application, or proceedings on my behalf.</li>
+    <li>To collect rents, profits, dividends, and all other sums of money due or payable to me from any person, firm, company, or authority.</li>
+    <li>To operate my bank accounts, including the power to deposit, withdraw, and transfer funds, and to sign cheques, drafts, and other banking instruments.</li>
+    <li>To sell, purchase, mortgage, lease, exchange, or otherwise deal with any of my movable or immovable properties.</li>
+    <li>To represent me before any revenue authority and to apply for, obtain, or surrender any license, permit, or registration on my behalf.</li>
+    <li>To appoint, engage, or dismiss any servant, agent, or employee and to fix their terms of employment and remuneration.</li>
+  {% endif %}
+</ol>
+
+{% if custom_powers %}
+<h2>ADDITIONAL SPECIFIC POWERS</h2>
+<p>{{ custom_powers }}</p>
+{% endif %}
+
+<h2>TERMS AND CONDITIONS</h2>
+<ol class="clause-list">
+  <li><strong>Effective Date:</strong> This Power of Attorney shall come into effect from <span class="field-value">{{ effective_date | default('_______________') }}</span>.</li>
+
+  <li><strong>Duration:</strong> This Power of Attorney shall remain valid and in force until <span class="field-value">{{ expiry_date | default('its revocation by the Principal') }}</span>, unless sooner revoked by the Principal.</li>
+
+  <li><strong>Geographic Scope:</strong> The powers granted herein shall be exercisable within <span class="field-value">{{ geographic_scope | default('the territory of Pakistan') }}</span>.</li>
+
+  <li><strong>Good Faith:</strong> The Attorney shall exercise the powers granted herein in good faith, with due diligence, and in the best interest of the Principal.</li>
+
+  <li><strong>Accountability:</strong> The Attorney shall maintain proper accounts of all transactions undertaken on behalf of the Principal and shall render accounts thereof as and when required by the Principal.</li>
+
+  <li><strong>Non-Transferability:</strong> The Attorney shall not delegate or transfer the powers granted herein to any other person unless expressly authorized by the Principal in writing.</li>
+
+  <li><strong>Revocation:</strong> The Principal reserves the right to revoke this Power of Attorney at any time by giving written notice to the Attorney. Such revocation shall take effect from the date of receipt of notice by the Attorney.</li>
+
+  <li><strong>Indemnity:</strong> The Principal hereby agrees to ratify and confirm all lawful acts done by the Attorney in the exercise of the powers granted herein.</li>
+
+  <li><strong>Governing Law:</strong> This Power of Attorney shall be governed by the Power of Attorney Act, 1882, and other applicable laws of Pakistan.</li>
+</ol>
+
+<p><strong>IN WITNESS WHEREOF</strong>, I, the Principal, have executed this General Power of Attorney on the date first above written, in the presence of the undersigned witnesses.</p>
+
+<div class="signature-block">
+  <div>
+    <div class="signature-line">
+      Principal (Executant)<br>
+      <span class="field-value">{{ principal_name | default('_______________') }}</span><br>
+      CNIC: <span class="field-value">{{ principal_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+  <div>
+    <div class="signature-line">
+      Attorney (Agent)<br>
+      <span class="field-value">{{ attorney_name | default('_______________') }}</span><br>
+      CNIC: <span class="field-value">{{ attorney_cnic | default('_______________') }}</span>
+    </div>
+  </div>
+</div>
+
+<div class="witnesses">
+  <h2>WITNESSES</h2>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>Witness 1:</strong><br>
+        Name: <span class="field-value">{{ witness1_name | default('_______________') }}</span><br>
+        CNIC: <span class="field-value">{{ witness1_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">Signature</div>
+      </td>
+      <td style="width: 50%; padding: 10px; vertical-align: top;">
+        <strong>Witness 2:</strong><br>
+        Name: <span class="field-value">{{ witness2_name | default('_______________') }}</span><br>
+        CNIC: <span class="field-value">{{ witness2_cnic | default('_______________') }}</span><br><br>
+        <div class="signature-line">Signature</div>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div style="margin-top: 40px; text-align: center; border-top: 2px solid #000; padding-top: 15px;">
+  <p><strong>ATTESTATION BY OATH COMMISSIONER / NOTARY PUBLIC</strong></p>
+  <p>Attested and verified on this <span class="field-value">{{ effective_date | default('_______________') }}</span>.</p>
+  <div class="signature-line" style="margin: 30px auto;">
+    Oath Commissioner / Notary Public<br>
+    (Seal &amp; Stamp)
+  </div>
+</div>
+
+{% endblock %}
